@@ -14,7 +14,7 @@ CURAM|Lawan landai
 KERUH|Lawan jernih
 LUNAS|Sudah dibayar semua
 GERSANG|Lawan subur
-TANDUS|Tanah yang tidak bisa ditanami
+TANDUS|Tidak bisa ditumbuhi tanaman
 SURUT|Lawan pasang
 RAKSASA|Makhluk sangat besar
 MUSUH|Lawan kawan
@@ -24,6 +24,36 @@ ANGKUH|Sombong
 TABAH|Kuat hati menghadapi cobaan
 SEMBUH|Pulih dari sakit
 KUNO|Lawan modern
+SEMPIT|Lawan luas
+DANGKAL|Lawan dalam
+TUMPUL|Lawan tajam
+KASAR|Lawan halus
+RAJIN|Lawan malas
+RAMAI|Lawan sepi
+LAMBAT|Lawan cepat
+MURAH|Lawan mahal
+GENAP|Lawan ganjil
+CEKUNG|Lawan cembung
+MANDIRI|Tidak bergantung pada orang lain
+GIGIH|Tidak mudah menyerah
+RAMPUNG|Padanan selesai
+ELOK|Padanan indah
+RISAU|Padanan gelisah
+SANTAI|Tidak terburu-buru
+KONYOL|Lucu yang kelewatan
+LEZAT|Padanan enak
+GURIH|Rasa sedap bersantan atau berkaldu
+SEPAT|Rasa salak muda
+AMIS|Bau ikan mentah
+WANGI|Lawan busuk, untuk bau
+LETIH|Padanan capek
+GEGABAH|Bertindak tanpa berpikir
+TELADAN|Contoh yang baik
+SEJUK|Hawa pegunungan
+GERAH|Rasa badan saat kipas mati
+KEBAL|Tidak mempan
+PUDAR|Warna yang mulai hilang
+RAPUH|Mudah patah
 @Kota dan daerah
 JAKARTA|Kota tempat Monas berdiri
 BANDUNG|Kota berjuluk Paris van Java
@@ -50,6 +80,34 @@ KUPANG|Ibu kota Nusa Tenggara Timur
 JAMBI|Provinsi dan ibu kotanya bernama sama, di Sumatra
 SABANG|Ujung barat dalam lagu nasional
 MERAUKE|Ujung timur dalam lagu nasional
+YOGYAKARTA|Kota pelajar yang punya Malioboro
+CIREBON|Kota Udang di Jawa Barat
+TASIKMALAYA|Kota di Priangan Timur, terkenal dengan payung geulis
+BANYUWANGI|Ujung timur Jawa tempat Kawah Ijen
+BALIKPAPAN|Kota Minyak di Kalimantan Timur
+BANJARMASIN|Kota Seribu Sungai
+PEKANBARU|Ibu kota Riau
+MATARAM|Ibu kota Nusa Tenggara Barat
+DENPASAR|Ibu kota Bali
+KENDARI|Ibu kota Sulawesi Tenggara
+GORONTALO|Provinsi di utara Sulawesi, ibu kotanya bernama sama
+SERANG|Ibu kota Banten
+BENGKULU|Provinsi tempat Bung Karno pernah diasingkan dan bertemu Fatmawati
+TERNATE|Kota di kaki Gunung Gamalama
+SORONG|Kota gerbang menuju Raja Ampat
+MANOKWARI|Ibu kota Papua Barat
+BATAM|Pulau industri di dekat Singapura
+BELITUNG|Pulau Laskar Pelangi
+NIAS|Pulau dengan tradisi lompat batu
+FLORES|Pulau tempat Danau Kelimutu
+SUMBA|Pulau penghasil kain tenun dan kuda cendana
+KEDIRI|Kota tahu kuning dan Gunung Kelud
+JEPARA|Kota ukir
+PEKALONGAN|Kota Batik di pesisir utara Jawa
+MAGELANG|Kota terdekat dengan Borobudur
+GARUT|Kota penghasil dodol
+SUMEDANG|Kota tahu goreng yang terkenal
+LAMONGAN|Kabupaten asal soto dan pecel lele di banyak tenda
 @Budaya Nusantara
 BATIK|Kain bermotif yang dibuat dengan canting
 WAYANG|Pertunjukan bayangan dengan dalang
@@ -73,11 +131,36 @@ JOGLO|Rumah adat Jawa Tengah
 GADANG|Rumah adat Minangkabau, beratap seperti tanduk
 CONGKLAK|Permainan memindahkan biji di papan berlubang
 GASING|Mainan yang berputar pada porosnya
+BELANGKON|Penutup kepala pria Jawa
+SURJAN|Baju lurik pria Jawa
+SIGER|Mahkota pengantin Lampung
+TONGKONAN|Rumah adat Toraja
+REBAB|Alat musik gesek dalam gamelan
+KENDI|Wadah air minum dari tanah liat
+CELURIT|Senjata tradisional Madura
+BADIK|Senjata tradisional Bugis dan Makassar
+PENDET|Tari penyambutan dari Bali
+LEGONG|Tari klasik Bali yang gemulai
+JAIPONG|Tari pergaulan khas Sunda
+LENONG|Teater tradisional Betawi
+LUDRUK|Teater tradisional Jawa Timur
+DEBUS|Kesenian kebal senjata dari Banten
+PENCAK|Pasangan kata silat
+KARAPAN|Balap sapi di Madura
+SEKATEN|Perayaan Maulid di Keraton Yogyakarta dan Surakarta
+TUMPENG|Nasi berbentuk kerucut untuk syukuran
+KENDURI|Perjamuan untuk selamatan
+ANGPAU|Amplop merah saat Imlek
+BARONGSAI|Tarian singa saat Imlek
+OGOH|Kalau diulang, jadi patung raksasa menjelang Nyepi
+ENGKLEK|Permainan melompati petak dengan satu kaki
+EGRANG|Permainan berjalan di atas tongkat bambu
+BEKEL|Permainan bola karet kecil dan biji logam
 @Kuliner
 PEMPEK|Olahan ikan dengan kuah cuko
 GUDEG|Nangka muda manis khas Yogyakarta
 RAWON|Sup daging hitam khas Jawa Timur
-KLUWEK|Biji yang membuat rawon menjadi hitam
+KELUAK|Biji yang membuat rawon menjadi hitam
 KETOPRAK|Tahu, bihun, bumbu kacang; juga seni panggung Jawa
 PECEL|Sayuran berbumbu kacang
 GADO|Kalau diulang, jadi salad Indonesia
@@ -92,6 +175,28 @@ SANTAN|Perasan kelapa parut
 PAPEDA|Bubur sagu dari Papua dan Maluku
 DAWET|Nama Jawa untuk cendol
 JAMU|Minuman herbal yang digendong mbok
+SEBLAK|Kerupuk basah pedas khas Bandung
+BATAGOR|Bakso tahu goreng
+GETUK|Singkong tumbuk manis khas Jawa Tengah
+LEMPER|Ketan isi ayam berbungkus daun pisang
+NAGASARI|Kue pisang berbungkus daun
+DODOL|Penganan lengket manis dari Garut
+WAJIK|Penganan ketan gula merah, juga lambang di kartu remi
+BIKA|... Ambon, kue yang justru dari Medan
+GEPUK|Daging sapi pukul khas Sunda
+BREM|Penganan sari ketan dari Madiun
+RENGGINANG|Kerupuk nasi ketan yang sering bersembunyi di kaleng biskuit
+KETAN|Beras yang lengket
+OREK|Tempe yang diiris kecil dan dimasak kecap
+SAYURASEM|Kuah segar bermelinjo dan jagung (dua kata digabung)
+SERUNDENG|Kelapa parut goreng berbumbu
+KEMIRI|Bumbu berminyak, konon menghitamkan rambut
+KETUMBAR|Bumbu yang sering tertukar dengan merica
+LENGKUAS|Rimpang yang menyamar jadi daging di rendang
+SERAI|Batang harum untuk bumbu dan pengusir nyamuk
+CENGKIH|Rempah berbentuk paku, bahan rokok kretek
+PALA|Rempah Banda yang diperebutkan bangsa Eropa
+VANILI|Pengharum kue
 @Pengetahuan
 JUPITER|Planet terbesar di tata surya
 MARS|Planet merah
@@ -114,7 +219,7 @@ KOMODO|Kadal terbesar di dunia
 ORANGUTAN|Kera besar berbulu cokelat kemerahan
 BADAK|Hewan bercula di Ujung Kulon
 KANGURU|Hewan Australia berkantong
-PINGUIN|Burung kutub yang tidak bisa terbang
+PENGUIN|Burung pandai berenang yang tidak bisa terbang
 PAUS|Mamalia terbesar di laut
 KELELAWAR|Mamalia yang bisa terbang
 UNTA|Kapal padang pasir
@@ -126,8 +231,42 @@ KAIRO|Ibu kota Mesir
 RUPIAH|Mata uang Indonesia
 YEN|Mata uang Jepang
 EURO|Mata uang Jerman dan Prancis
+MERKURIUS|Planet terdekat dari Matahari
+NEPTUNUS|Planet terjauh dari Matahari
+URANUS|Planet ketujuh dari Matahari
+ASTRONAUT|Orang yang pergi ke luar angkasa
+SATELIT|Mengitari planet, bisa buatan manusia
+ROKET|Kendaraan peluncur ke luar angkasa
+BATERAI|Penyimpan listrik
+ENERGI|Kemampuan melakukan kerja
+UAP|Wujud gas dari air
+ESBATU|Air yang membeku untuk minuman (dua kata digabung)
+FOSIL|Sisa makhluk purba yang membatu
+DINOSAURUS|Reptil purba raksasa yang sudah punah
+LAMBUNG|Organ pencerna makanan yang bisa mag
+HATI|Organ penawar racun, juga tempat perasaan
+USUS|Organ pencernaan yang panjang berkelok
+OTAK|Pusat berpikir
+TULANG|Penyusun rangka
+OTOT|Penggerak tubuh, membesar kalau dilatih
+KULIT|Organ terluar tubuh
+VITAMIN|Ada A, B, C, D, E, dan K
+PROTEIN|Zat pembangun tubuh dari telur dan ikan
+KALSIUM|Mineral penguat tulang dan gigi
+VIRUS|Penyebab flu, juga pengganggu komputer
+BAKTERI|Makhluk satu sel, ada yang baik dalam yoghurt
+MAMALIA|Hewan yang menyusui anaknya
+REPTIL|Golongan ular, kadal, dan buaya
+LUMBA|Kalau diulang, jadi mamalia laut yang cerdas
+KOALA|Hewan Australia pemakan daun eukaliptus
+CITAH|Pelari tercepat di darat
+KUNGKANG|Hewan yang terkenal paling malas bergerak
+BUNGLON|Hewan yang pandai berganti warna
+LANDAK|Hewan berduri tajam
+TERATAI|Bunga yang mengapung di air
+PUTRIMALU|Daunnya menguncup kalau disentuh (dua kata digabung)
 @Sejarah dan negara
-SUKARNO|Presiden pertama Indonesia
+SUKARNO|Presiden pertama Indonesia (tanpa ejaan lama)
 HATTA|Wakil presiden pertama Indonesia
 KARTINI|Pahlawan emansipasi dari Jepara
 DIPONEGORO|Pangeran pemimpin Perang Jawa
@@ -137,6 +276,17 @@ MERDEKA|Dipekikkan sambil mengepalkan tangan
 PROKLAMASI|Dibacakan pada 17 Agustus 1945
 BOROBUDUR|Candi Buddha terbesar di dunia
 PRAMBANAN|Candi Hindu dalam legenda Roro Jonggrang
+MONAS|Tugu berpuncak emas di Jakarta
+SOEHARTO|Presiden kedua Indonesia (ejaan lama)
+MEGAWATI|Presiden perempuan pertama Indonesia
+PATTIMURA|Pahlawan Maluku pada uang seribu rupiah lama
+JENDERAL|Pangkat tertinggi perwira
+UPACARA|Dilakukan tiap Senin di lapangan sekolah
+BENDERA|Dikibarkan di tiang
+PEMILU|Pesta demokrasi lima tahunan
+GUBERNUR|Kepala provinsi
+CAMAT|Atasan lurah, bawahan bupati
+LURAH|Bawahan camat, bekerja di dekat rumah warga
 @Teka-teki
 BAYANGAN|Selalu mengikutimu, hilang saat gelap
 NAMA|Milikmu, tetapi lebih sering dipakai orang lain
@@ -150,9 +300,45 @@ BENSIN|Minuman favorit motor
 SISIR|Bergigi, tetapi tidak menggigit
 JARUM|Bermata satu, tetapi tidak melihat
 SUMUR|Lubang dalam yang ditimba, bukan galian jalan
-PERANGKO|Keliling dunia dengan diam di pojok amplop
+PRANGKO|Keliling dunia dengan diam di pojok amplop
 CATUR|Permainan yang kudanya melangkah huruf L
 BATU|Ditemukan di ginjal, di cincin akik, dan di kepala orang ngeyel
 TROTOAR|Hak pejalan kaki yang sering jadi parkiran
 MACET|Penyakit jalan raya pada jam pulang kantor
 CICILAN|Datang tiap bulan tanpa diundang
+KEMARIN|Selalu lewat dan tidak pernah kembali
+BESOK|Selalu akan datang, tetapi tidak pernah tiba
+CERMAT|Teman hemat dan bersahaja
+TIDAK|Jawaban lawan dari ya
+MIMPI|Menonton film gratis sambil terpejam
+KANTUK|Tamu yang datang saat rapat siang
+KENTUT|Berbunyi tanpa mulut, tercium tanpa rupa
+PARKIR|Datang gratis, pulang ada yang meniup peluit
+SINYAL|Dicari dengan mengangkat ponsel tinggi-tinggi
+KASBON|Gaji yang datang sebelum waktunya
+ARISAN|Kumpul ibu-ibu sambil mengocok nama
+GOSIP|Digosok makin sip
+UTANG|Yang memberi ingat, yang menerima lupa
+REMOT|Selalu hilang saat ingin ganti saluran
+ALARM|Dipasang sendiri, dimatikan sendiri sambil kesal
+@Dunia
+BEIJING|Ibu kota Tiongkok
+LONDON|Kota Big Ben
+BERLIN|Ibu kota Jerman yang dulu terbelah tembok
+MADRID|Ibu kota Spanyol
+BANGKOK|Ibu kota Thailand
+ATHENA|Ibu kota Yunani
+MOSKWA|Ibu kota Rusia
+BELANDA|Negeri kincir angin
+ITALIA|Negara berbentuk sepatu bot
+JEPANG|Negeri Matahari Terbit
+MESIR|Negara Sungai Nil dan Sphinx
+BRASIL|Negara peraih lima Piala Dunia sepak bola
+ARGENTINA|Negara asal Lionel Messi
+INDIA|Negara Taj Mahal
+AUSTRALIA|Negara yang juga sebuah benua
+AFRIKA|Benua tempat Gurun Sahara
+EROPA|Benua tempat Prancis dan Jerman
+DOLAR|Mata uang Amerika Serikat
+RINGGIT|Mata uang Malaysia
+REAL|Mata uang Brasil

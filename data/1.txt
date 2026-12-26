@@ -14,7 +14,6 @@ ULAR|Melata dan tidak berkaki
 KELINCI|Bertelinga panjang, gemar wortel
 MONYET|Pemanjat pohon yang suka pisang
 KATAK|Dulunya kecebong
-CICAK|Pemburu nyamuk di dinding
 BUAYA|Reptil sungai, dijuluki darat kalau gombal
 HARIMAU|Kucing besar berbelang dari Sumatra
 KERBAU|Pembajak sawah
@@ -23,6 +22,34 @@ SINGA|Dijuluki raja hutan
 TIKUS|Musuh bebuyutan kucing
 UDANG|Ada yang bersembunyi di balik batu
 SIPUT|Berjalan lambat sambil membawa rumah
+ANJING|Penjaga rumah yang menggonggong
+BABI|Hewan yang gemar berkubang, ada yang hutan
+DOMBA|Bulunya menjadi wol
+ANGSA|Unggas berleher panjang yang suka menyosor
+MERPATI|Burung lambang perdamaian
+ELANG|Burung pemangsa bermata tajam
+GAGAK|Burung hitam bersuara kaok
+BEO|Burung yang pandai menirukan suara
+MERAK|Burung dengan ekor seperti kipas indah
+KURA|Kalau diulang, jadi hewan lambat bertempurung
+PENYU|Bertelur di pantai, hidup di laut
+HIU|Ikan pemangsa bergigi tajam
+GURITA|Hewan laut bertangan delapan
+KEPITING|Berjalan miring dan bercapit
+KERANG|Bercangkang, bisa menghasilkan mutiara
+CUMI|Kalau diulang, jadi hewan laut bertinta
+LELE|Ikan berkumis teman pecel
+KECOAK|Serangga cokelat yang bikin orang naik kursi
+LALAT|Suka hinggap di makanan terbuka
+KUPU|Kalau diulang, jadi serangga bersayap indah
+BELALANG|Serangga hijau yang pandai melompat
+JANGKRIK|Berbunyi krik-krik di malam hari
+CACING|Tidak bertulang, menggemburkan tanah
+ZEBRA|Kuda bergaris hitam putih
+RUSA|Hewan bertanduk cabang yang bertutul
+BERUANG|Hewan besar penyuka madu
+SERIGALA|Melolong saat bulan purnama
+PANDA|Hewan hitam putih pemakan bambu
 @Makanan dan minuman
 NASI|Beras yang sudah ditanak
 TEMPE|Kedelai yang diragikan
@@ -46,6 +73,27 @@ MARTABAK|Ada yang telur, ada yang manis
 TELUR|Bisa didadar atau diceplok
 ROTI|Dibuat dari tepung dan ragi, lalu dipanggang
 CENDOL|Hijau kenyal dalam es bersantan
+KECAP|Bumbu cair hitam, ada yang manis
+SAUS|Merah, dituang ke atas kentang goreng
+MENTEGA|Olesan roti dari susu
+KEJU|Olahan susu kesukaan tikus kartun
+COKELAT|Manis, sering dihadiahkan saat hari kasih sayang
+PERMEN|Gula-gula yang diisap
+DONAT|Kue bundar berlubang di tengah
+PUDING|Pencuci mulut yang kenyal
+SOP|Sayur berkuah bening dengan wortel dan kol
+PEPES|Ikan berbumbu dibungkus daun lalu dikukus
+OPOR|Ayam bersantan teman ketupat
+LUMPIA|Kulit tipis digulung berisi rebung
+BAKWAN|Gorengan berisi sayuran
+CILOK|Aci dicolok
+SIOMAI|Olahan ikan kukus bersaus kacang, sering bersama batagor
+ABON|Daging yang disuwir dan digoreng kering
+DENDENG|Daging tipis yang dikeringkan
+SIROP|Cairan manis berwarna, laris saat Ramadan
+KOLAK|Pisang dan ubi berkuah santan untuk berbuka
+MINYAK|Dipakai menggoreng
+TEPUNG|Bubuk halus bahan kue
 @Buah dan tanaman
 PISANG|Buah kuning, digoreng jadi teman ngopi
 MANGGA|Harum manis adalah salah satu jenisnya
@@ -56,7 +104,7 @@ PEPAYA|Buah oranye, daunnya pahit
 NANAS|Buah bermata banyak dan bermahkota
 SALAK|Buah berkulit seperti sisik ular
 KELAPA|Pohonnya nyiur, airnya segar
-RAMBUTAN|Buah merah berambut
+RAMBUTAN|Buah merah yang kulitnya gondrong
 PADI|Makin berisi makin merunduk
 MAWAR|Bunga berduri lambang cinta
 MELATI|Bunga putih harum, puspa bangsa
@@ -65,6 +113,31 @@ WORTEL|Sayur oranye, baik untuk mata
 JAGUNG|Dibakar saat malam tahun baru
 CABAI|Pedas, harganya sering bikin ibu-ibu menjerit
 BAMBU|Dipakai membuat angklung
+APEL|Buah merah yang menggoda Putri Salju
+ANGGUR|Buah kecil bergerombol
+MELON|Buah bundar berkulit jaring
+STROBERI|Buah merah kecil berbintik
+JAMBU|Ada yang air, ada yang biji
+MANGGIS|Buah berkulit ungu, isinya putih
+NANGKA|Buah besar bergetah, jangan terkena getahnya saja
+SIRSAK|Buah hijau berduri lunak, asam manis
+DUKU|Buah kecil bulat dari Palembang
+ALPUKAT|Buah hijau yang enak dijus dengan cokelat
+SAWO|Buah cokelat manis, juga nama warna kulit
+KANGKUNG|Sayur yang sering ditumis, tumbuh di air
+TERONG|Sayur ungu panjang
+TOMAT|Merah, disangka sayur padahal buah
+TIMUN|Pernah dicuri si kancil
+KENTANG|Umbi yang digoreng jadi teman burger
+SINGKONG|Umbi yang diolah menjadi keripik dan tapai
+BAWANG|Mengirisnya bikin menangis
+KACANG|Lupa pada kulitnya
+JAMUR|Tumbuh di musim hujan, berbentuk payung
+KAKTUS|Tanaman berduri di gurun
+RUMPUT|Milik tetangga selalu tampak lebih hijau
+AKAR|Bagian tanaman di dalam tanah
+DAUN|Bagian tumbuhan yang biasanya hijau
+RANTING|Cabang pohon yang kecil
 @Rumah dan benda
 PINTU|Diketuk sebelum masuk
 JENDELA|Lubang rumah untuk udara dan cahaya
@@ -94,6 +167,42 @@ DOMPET|Tempat uang, tipis di akhir bulan
 KIPAS|Mengusir gerah tanpa AC
 GUNTING|Mengalahkan kertas, kalah oleh batu
 KARPET|Alas lantai, yang ajaib bisa terbang
+RUMAH|Tempat tinggal keluarga
+DAPUR|Ruang tempat memasak
+KAMAR|Ruang untuk tidur
+ATAP|Pelindung rumah dari hujan
+DINDING|Kabarnya punya telinga
+LANTAI|Dipel supaya bersih
+LEMARI|Tempat menyimpan baju
+KOMPOR|Alat masak yang menyala
+WAJAN|Alat menggoreng
+PANCI|Alat merebus
+GARPU|Alat makan bergigi
+CANGKIR|Wadah minum kopi bertelinga satu
+BOTOL|Wadah air berleher
+TEKO|Wadah menuang teh
+RANTANG|Wadah makanan bersusun
+TIKAR|Alas duduk anyaman untuk piknik
+SELIMUT|Penghangat badan saat tidur
+KELAMBU|Pelindung tidur dari nyamuk
+SETRIKA|Merapikan baju kusut
+JEMURAN|Diangkat buru-buru kalau hujan
+OBENG|Pemutar sekrup
+PALU|Pemukul paku, juga kota di Sulawesi
+PAKU|Runcing, dipukul ke kayu
+GERGAJI|Alat memotong kayu bergerigi
+TANG|Alat penjepit dari besi
+LEM|Perekat kertas
+KERTAS|Lembaran untuk menulis
+PENGHAPUS|Menghilangkan tulisan pensil
+PENGGARIS|Alat mengukur garis
+SPIDOL|Alat tulis untuk papan putih
+TELEPON|Alat bicara jarak jauh
+TELEVISI|Kotak hiburan di ruang keluarga
+RADIO|Bersuara tetapi tidak bergambar
+KULKAS|Lemari dingin
+LILIN|Menerangi saat mati lampu, habis dimakan api
+KOREK|Pemantik api
 @Alam
 MATAHARI|Terbit di timur
 BULAN|Satelit alami Bumi
@@ -126,6 +235,23 @@ NENEK|Ibunya ibu
 PAMAN|Adik laki-laki ibu
 ADIK|Saudara yang lebih muda
 BAYI|Manusia yang baru lahir
+KEPALA|Pundak, lutut, kaki dimulai dari sini
+RAMBUT|Dipotong di tukang cukur
+MULUT|Untuk makan dan bicara
+LEHER|Penghubung kepala dan badan
+KAKI|Dipakai berjalan
+JARI|Ada sepuluh di kedua tangan
+KUKU|Dipotong kalau panjang
+PIPI|Bagian wajah yang sering dicubit
+DAHI|Bagian wajah di atas alis
+ALIS|Rambut di atas mata
+KUMIS|Rambut di atas bibir
+SIKU|Lekukan lengan
+PUNGGUNG|Bagian belakang badan
+KAKAK|Saudara yang lebih tua
+SEPUPU|Anak paman atau bibi
+CUCU|Anak dari anak
+KEMBAR|Lahir bersama dan berwajah mirip
 @Sehari-hari
 SEKOLAH|Tempat murid belajar
 PASAR|Tempat tawar-menawar
@@ -156,3 +282,65 @@ GITAR|Alat musik petik bersenar enam
 GENDANG|Alat musik yang dipukul
 SEPULUH|Lima ditambah lima
 SEGITIGA|Bangun datar bersisi tiga
+MASJID|Tempat salat berjemaah
+GEREJA|Tempat ibadah umat Kristen
+PURA|Tempat ibadah umat Hindu
+KANTOR|Tempat pegawai bekerja
+BANK|Tempat menabung uang
+APOTEK|Tempat membeli obat
+STASIUN|Tempat naik kereta
+TERMINAL|Tempat naik bus
+BANDARA|Tempat naik pesawat
+HOTEL|Tempat menginap saat bepergian
+TAMAN|Tempat bermain yang banyak bunganya
+MASINIS|Pengemudi kereta api
+TENTARA|Penjaga pertahanan negara
+KOKI|Juru masak di restoran
+PENJAHIT|Pembuat baju
+PEMADAM|Petugas kebakaran, mobilnya merah
+SOPIR|Pengemudi mobil
+BIDAN|Membantu ibu melahirkan
+SEMINGGU|Lamanya tujuh hari
+JANUARI|Bulan pertama
+DESEMBER|Bulan terakhir
+MINGGU|Hari libur sekolah
+LINGKARAN|Bentuk roda
+PERSEGI|Bangun datar bersisi empat sama panjang
+KUNING|Warna pisang matang
+BIRU|Warna langit cerah
+HITAM|Warna arang
+UNGU|Campuran merah dan biru
+ULANGTAHUN|Dirayakan setahun sekali dengan kue (dua kata digabung)
+PETAK|Kalau diikuti umpet, jadi permainan bersembunyi
+KELERENG|Bola kaca kecil untuk dimainkan
+BONEKA|Mainan yang dipeluk saat tidur
+PERAHU|Bisa dibuat dari kertas lipat
+PIANO|Alat musik bertuts hitam putih
+SERULING|Alat musik tiup dari bambu
+@Pakaian
+BAJU|Dikancingkan di badan
+CELANA|Pakaian berkaki dua
+ROK|Bawahan anak perempuan
+TOPI|Penutup kepala, bisa bundar
+JAKET|Dipakai pengendara motor supaya hangat
+KAUS|Baju santai, juga pembungkus kaki
+DASI|Dililitkan di kerah
+SABUK|Pengikat pinggang
+KACAMATA|Bertengger di hidung, membantu melihat
+CINCIN|Melingkar di jari
+GELANG|Melingkar di tangan
+KALUNG|Melingkar di leher
+ANTING|Menggantung di telinga
+@Alam dan cuaca
+HUTAN|Kumpulan pohon lebat
+SAWAH|Tempat padi ditanam
+DANAU|Genangan air luas di darat
+OMBAK|Bergulung di laut, dicari peselancar
+PETIR|Kilat yang disertai guntur
+KABUT|Uap air yang membuat pandangan samar
+SALJU|Putih dan dingin, bahan orang-orangan berhidung wortel
+DEBU|Butiran halus di atas lemari
+LUMPUR|Tanah basah kesukaan kerbau
+EMBUN|Titik air di daun pada pagi hari
+LANGIT|Biru di siang hari, ada di atas kita
+BUMI|Planet tempat kita hidup

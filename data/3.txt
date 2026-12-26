@@ -19,6 +19,26 @@ TUBA|Air susu dibalas dengan air ...
 PASAK|Besar ... daripada tiang
 ARANG|Menang jadi ..., kalah jadi abu
 DURI|Bagai ... dalam daging
+BUKIT|Sedikit demi sedikit lama-lama menjadi ...
+PAGAR|... makan tanaman
+JARING|Alat menangkap ikan dari benang
+LAPUK|Tak ... oleh hujan, tak lekang oleh panas
+LEKANG|Retak karena panas; tak lapuk oleh hujan, tak ... oleh panas
+TEMPURUNG|Bagai katak dalam ...
+RAGI|Tempe dan tapai tak jadi tanpanya
+RAKIT|Perahu datar dari bambu yang diikat
+TEPIAN|Berenang-renang ke ...
+DAYUNG|Sekali ..., dua tiga pulau terlampaui
+KERA|Bagai ... diberi bunga
+PINANG|Bagai ... dibelah dua
+TELUNJUK|... lurus, kelingking berkait
+KELINGKING|Jari paling kecil
+TALAS|Bagai air di daun ...
+MUARA|Tempat sungai bertemu laut
+LALANG|Bagai ... ditiup angin, tidak punya pendirian
+GUNTUR|Mengharap ... di langit, air di tempayan dicurahkan
+SESAL|... dahulu pendapatan, ... kemudian tidak berguna
+SAUH|Jangkar, dalam bahasa pelaut lama
 @Ungkapan
 KUTU|... buku: orang yang gemar membaca
 KAMBINGHITAM|Orang yang disalahkan atas kesalahan orang lain (dua kata digabung)
@@ -30,6 +50,18 @@ GULUNGTIKAR|Bangkrut (dua kata digabung)
 NAIKDAUN|Mulai terkenal (dua kata digabung)
 TANGANKANAN|Orang kepercayaan (dua kata digabung)
 BESARKEPALA|Sombong karena dipuji (dua kata digabung)
+ANAKEMAS|Orang kesayangan atasan (dua kata digabung)
+TANGANBESI|Cara memimpin yang keras (dua kata digabung)
+RINGANTANGAN|Suka menolong (dua kata digabung)
+KERASKEPALA|Tidak mau mengalah (dua kata digabung)
+CUCITANGAN|Tidak mau bertanggung jawab (dua kata digabung)
+KUTULONCAT|Suka berpindah-pindah partai atau pekerjaan (dua kata digabung)
+ADUDOMBA|Membuat dua pihak bertengkar (dua kata digabung)
+CARIMUKA|Berbuat baik supaya dipuji atasan (dua kata digabung)
+ANGKATKAKI|Pergi (dua kata digabung)
+MATIKUTU|Tidak berkutik lagi (dua kata digabung)
+BUAHBIBIR|Bahan pembicaraan orang (dua kata digabung)
+JAGOKANDANG|Berani hanya di wilayah sendiri (dua kata digabung)
 @Kosakata
 NISCAYA|Pasti; tentu
 SWAFOTO|Padanan resmi untuk selfie
@@ -66,6 +98,61 @@ INSOMNIA|Sulit tidur
 FOBIA|Ketakutan berlebihan terhadap sesuatu
 KLEPTOMANIA|Dorongan mencuri tanpa alasan
 PSEUDONIM|Nama samaran pengarang
+TANGKAL|Menahan agar bahaya tidak datang
+AKBAR|Besar; agung
+AMBISI|Keinginan keras mencapai sesuatu
+ANGGARAN|Rencana pendapatan dan belanja
+ARSIP|Dokumen lama yang disimpan
+BIJAKSANA|Selalu memakai akal budi
+BUNGKAM|Tidak mau berbicara
+DERAI|Bunyi hujan atau tawa yang berhamburan
+DILEMA|Maju kena, mundur kena
+EGOIS|Hanya memikirkan diri sendiri
+ELEGI|Syair ratapan
+ESTETIKA|Cabang filsafat tentang keindahan
+FANA|Tidak kekal
+GEMURUH|Bunyi seperti air terjun
+GLADI|Latihan terakhir sebelum pentas, sering diikuti kata bersih
+HAMPA|Kosong
+HARMONI|Keselarasan
+HIPOKRIT|Orang munafik
+IMBAUAN|Ajakan atau seruan resmi
+INTUISI|Bisikan hati tanpa penalaran
+JARGON|Istilah khusus kelompok tertentu
+KARISMA|Daya pikat seorang pemimpin
+KENDALA|Halangan; rintangan
+KRONOLOGI|Urutan waktu kejadian
+LAGA|Jenis film yang penuh perkelahian
+LEGENDA|Cerita rakyat; juga keterangan pada peta
+LOGIKA|Jalan pikiran yang masuk akal
+MANDAT|Perintah atau kuasa dari rakyat
+MISTERI|Belum terungkap sampai halaman terakhir novel detektif
+NOSTALGIA|Rindu pada masa lalu
+OPTIMIS|Selalu berpengharapan baik
+PESIMIS|Selalu berpandangan buruk
+PLAGIAT|Karya hasil menjiplak
+POLEMIK|Perdebatan di media massa
+PRASASTI|Piagam yang ditulis pada batu
+RETORIKA|Seni berpidato
+RITUAL|Tata cara upacara keagamaan
+SKEPTIS|Kurang percaya; ragu-ragu
+SPONTAN|Tanpa direncanakan
+TAKHTA|Kursi kebesaran raja
+TEKAD|Kemauan yang bulat
+TIRANI|Kekuasaan sewenang-wenang
+TOLERANSI|Sikap menghargai perbedaan
+URBANISASI|Perpindahan penduduk desa ke kota
+UTOPIA|Negeri khayalan yang serba sempurna
+VISI|Pandangan jauh ke depan, biasa berpasangan dengan misi
+WASPADA|Berhati-hati dan berjaga-jaga
+WIBAWA|Pembawaan yang membuat orang segan
+PONSEL|Telepon genggam
+LAMAN|Padanan resmi untuk website
+SANDI|Kode rahasia pembuka akun
+AKUN|Dimiliki setiap pengguna media sosial
+TAGAR|Kata bertanda pagar di media sosial
+PERETAS|Padanan resmi untuk hacker
+KECERDASAN|Yang buatan disingkat AI
 @Ilmu alam
 FOTOSINTESIS|Cara daun memasak dengan cahaya matahari
 KLOROFIL|Zat hijau daun
@@ -81,8 +168,8 @@ KOMET|Benda langit berekor
 GALAKSI|Kumpulan miliaran bintang
 GRAVITASI|Penyebab apel jatuh dalam kisah Newton
 METAMORFOSIS|Perubahan dari ulat menjadi kupu-kupu
-HERBIVORA|Hewan pemakan tumbuhan
-KARNIVORA|Hewan pemakan daging
+HERBIVOR|Hewan pemakan tumbuhan
+KARNIVOR|Hewan pemakan daging
 AMFIBI|Hidup di dua alam
 PANKREAS|Organ penghasil insulin
 INSULIN|Hormon pengatur gula darah
@@ -92,6 +179,43 @@ ENZIM|Protein yang mempercepat reaksi dalam tubuh
 BAROMETER|Pengukur tekanan udara
 MIKROSKOP|Alat untuk melihat kuman
 SONAR|Pelacak bawah air memakai gelombang bunyi
+ATOM|Bagian terkecil unsur
+MOLEKUL|Gabungan dua atom atau lebih
+PROTON|Partikel inti bermuatan positif
+ELEKTRON|Partikel bermuatan negatif
+NITROGEN|Gas terbanyak di atmosfer
+METANA|Gas utama dalam gas alam
+KOROSI|Perkaratan logam
+EVAPORASI|Penguapan
+KONDENSASI|Pengembunan
+FOTOSFER|Permukaan Matahari yang tampak
+ATMOSFER|Selubung udara bumi
+EROSI|Pengikisan tanah oleh air
+ABRASI|Pengikisan pantai oleh ombak
+SEDIMEN|Endapan lumpur dan pasir
+TSUNAMI|Gelombang besar akibat gempa bawah laut
+TORNADO|Angin puting beliung raksasa
+MONSUN|Angin musim yang berganti arah
+MERIDIAN|Garis bujur
+EKOSISTEM|Kesatuan makhluk hidup dan lingkungannya
+MANGROVE|Hutan bakau
+PLANKTON|Jasad renik yang melayang di laut
+OMNIVOR|Pemakan segala
+INSEKTISIDA|Pembasmi serangga
+HORMON|Pembawa pesan kimia dalam tubuh
+ADRENALIN|Hormon yang terpacu saat takut
+TRAKEA|Batang tenggorokan
+DIAFRAGMA|Sekat antara rongga dada dan perut
+KORNEA|Lapisan bening di depan bola mata
+ARTERI|Pembuluh nadi
+VENA|Pembuluh balik
+NEURON|Sel saraf
+GENETIKA|Ilmu tentang pewarisan sifat
+VOLT|Satuan tegangan listrik
+WATT|Satuan daya
+JOULE|Satuan energi
+KELVIN|Satuan suhu yang nolnya mutlak
+DESIBEL|Satuan kekuatan bunyi
 @Dunia
 CANBERRA|Ibu kota Australia, bukan Sydney
 ANKARA|Ibu kota Turki, bukan Istanbul
@@ -114,6 +238,32 @@ BAHT|Mata uang Thailand
 RUBEL|Mata uang Rusia
 WON|Mata uang Korea Selatan
 PESO|Mata uang Meksiko dan Filipina
+WELLINGTON|Ibu kota Selandia Baru
+BUDAPEST|Ibu kota Hungaria
+WARSAWA|Ibu kota Polandia
+WINA|Ibu kota Austria, kota musik klasik
+PRAHA|Ibu kota Ceko
+HELSINKI|Ibu kota Finlandia
+STOCKHOLM|Ibu kota Swedia
+DUBLIN|Ibu kota Irlandia
+LIMA|Ibu kota Peru, juga angka
+HAVANA|Ibu kota Kuba
+SANTIAGO|Ibu kota Cile
+TEHERAN|Ibu kota Iran
+RIYADH|Ibu kota Arab Saudi
+DOHA|Ibu kota Qatar
+VENESIA|Kota kanal di Italia
+BARCELONA|Kota Sagrada Familia
+PETRA|Kota batu merah di Yordania
+ANTARKTIKA|Benua es di kutub selatan
+GREENLAND|Pulau terbesar di dunia
+HIMALAYA|Pegunungan atap dunia
+SUEZ|Terusan penghubung Laut Merah dan Laut Tengah
+PANAMA|Terusan penghubung Atlantik dan Pasifik
+VATIKAN|Negara terkecil di dunia
+RUSIA|Negara terluas di dunia
+LIRA|Mata uang Turki
+DONG|Mata uang Vietnam
 @Indonesia
 TOBA|Danau vulkanik terbesar di Indonesia
 KAPUAS|Sungai terpanjang di Indonesia
@@ -125,7 +275,7 @@ BUNAKEN|Taman laut di Sulawesi Utara
 SRIWIJAYA|Kerajaan maritim yang berpusat di Palembang
 MAJAPAHIT|Kerajaan Gajah Mada dan Hayam Wuruk
 PALAPA|Sumpah Gajah Mada, juga nama satelit
-CENDRAWASIH|Burung surga dari Papua
+CENDERAWASIH|Burung surga dari Papua
 MALEO|Burung Sulawesi yang mengubur telurnya di pasir
 ANOA|Kerbau kerdil dari Sulawesi
 BEKANTAN|Monyet berhidung panjang dari Kalimantan
@@ -138,22 +288,63 @@ SUDIRMAN|Jenderal besar yang bergerilya sambil ditandu
 HABIBIE|Presiden ketiga, ahli pesawat terbang
 SUPRATMAN|Pencipta lagu Indonesia Raya
 FATMAWATI|Penjahit bendera pusaka Merah Putih
+SENTANI|Danau di Jayapura
+SINGKARAK|Danau di Sumatera Barat
+POSO|Danau di Sulawesi Tengah
+MERAPI|Gunung api sangat aktif di utara Yogyakarta
+BROMO|Gunung tempat upacara Kasada
+MAHAKAM|Sungai yang membelah Samarinda
+MUSI|Sungai di bawah Jembatan Ampera
+AMPERA|Jembatan ikon Palembang
+SURAMADU|Jembatan penghubung Surabaya dan Madura
+WAKATOBI|Taman laut di Sulawesi Tenggara
+BADUY|Masyarakat adat di Lebak, Banten
+TENGGER|Suku di sekitar Gunung Bromo
+ASMAT|Suku Papua yang terkenal dengan ukiran kayu
+MENDUT|Candi yang dilewati prosesi Waisak menuju Borobudur
+DEMAK|Kesultanan Islam pertama di Jawa
+GOWA|Kerajaan Sultan Hasanuddin
+HASANUDDIN|Sultan berjuluk Ayam Jantan dari Timur
+DEWANTARA|Ki Hajar, Bapak Pendidikan Nasional
+SJAHRIR|Perdana menteri pertama Indonesia
+WAHIDIN|Dokter penggagas Budi Utomo, bernama belakang Sudirohusodo
+BUDIUTOMO|Organisasi yang lahir 20 Mei 1908 (dua kata digabung)
+IMAMBONJOL|Pemimpin Perang Padri (dua kata digabung)
+JEPUN|Nama Bali untuk kamboja
+JALAK|Burung putih langka dari Bali
 @Seni, olahraga, hiburan
 CHAIRIL|Penyair Anwar yang menulis puisi "Aku"
 PRAMOEDYA|Penulis Tetralogi Buru
 AFFANDI|Pelukis yang memeras cat langsung dari tubenya
-BENYAMIN|Seniman Betawi yang bermarga S
+BENYAMIN|... Sueb, seniman serba bisa dari Betawi
 DANGDUT|Musik yang rajanya Rhoma Irama
 KERONCONG|Musik Bengawan Solo, juga bunyi perut lapar
-BULUTANGKIS|Olahraga penyumbang emas Olimpiade terbanyak bagi Indonesia
+BULUTANGKIS|Penyumbang emas Olimpiade terbanyak bagi Indonesia (dua kata digabung)
 RAKET|Alat pemukul kok
 MARATON|Lomba lari sekitar 42 kilometer
 JUDO|Bela diri Jepang yang banyak membanting
-SKAKMAT|Akhir permainan catur
+SEKAKMAT|Akhir permainan catur
 WASIT|Peniup peluit yang sering diprotes
 SOPRAN|Suara tinggi perempuan
 BIOLA|Alat musik yang digesek
 SAKSOFON|Alat musik tiup logam favorit musik jaz
+KARAWITAN|Seni musik gamelan
+KUBISME|Aliran lukis Picasso
+MOSAIK|Gambar dari potongan kaca atau keramik
+SKETSA|Gambar rancangan kasar
+MONOLOG|Sandiwara dengan satu pemain
+ORKESTRA|Kelompok musik besar yang dipimpin dirigen
+DIRIGEN|Pemimpin paduan suara
+TENOR|Suara tinggi laki-laki
+HARPA|Alat musik petik berdawai banyak
+AKORDEON|Alat musik yang ditarik dan ditekan
+SITER|Alat musik petik dalam gamelan
+SULAP|Pertunjukan kelinci keluar dari topi
+KARATE|Bela diri tangan kosong dari Jepang
+TAEKWONDO|Bela diri dari Korea
+SUMO|Gulat Jepang bertubuh besar
+TAKRAW|Olahraga sepak bola rotan
+PENALTI|Tendangan dari titik dua belas pas
 @Plesetan
 KALENDER|Jumlah harinya ratusan, tetapi muat digantung di dinding
 KENTONGAN|Alarm kampung yang tidak perlu baterai
@@ -163,3 +354,11 @@ DISKON|Kata yang membuat barang tak perlu jadi terasa perlu
 MANTAN|Dulu disayang, sekarang disenyapkan
 POLISITIDUR|Tidak pernah bangun, tetapi semua kendaraan melambat (dua kata digabung)
 TANGGALTUA|Musim mi instan bagi karyawan (dua kata digabung)
+WARKOP|Kantor kedua bagi yang belum punya kantor
+MAGER|Penyakit akhir pekan: malas gerak
+KEPO|Terlalu ingin tahu urusan orang
+CURHAT|Mencurahkan isi hati
+JOMLO|Paling sering ditanya kapan nikah
+TILANG|Oleh-oleh dari polisi karena lupa helm
+KONDANGAN|Makan siang yang dibayar dengan amplop
+LIBUR|Kata yang paling dicari di kalender

@@ -1,9 +1,6 @@
 @Kosakata langka
 ADIWARNA|Indah sekali; bagus sekali
-ANINDITA|Sempurna, tanpa cela (Sanskerta)
 ARUNIKA|Cahaya matahari pagi
-SWASTAMITA|Pemandangan saat matahari terbenam
-NAYANIKA|Mata yang indah dan memancarkan daya tarik
 RENJANA|Rasa hati yang kuat, seperti cinta atau rindu
 AMERTA|Abadi; tidak dapat mati
 NIRMALA|Tanpa cacat; bersih; suci
@@ -14,10 +11,9 @@ TIRTA|Air, dalam ragam sastra
 BAYU|Angin, dalam ragam sastra
 PAWANA|Angin juga, tetapi bukan bayu
 WANA|Hutan, dalam ragam sastra
-SAMIRANA|Angin sepoi, dalam ragam sastra
 PUSPA|Bunga, dalam ragam sastra
 SASMITA|Isyarat halus dalam budaya Jawa
-LINDAP|Teduh; samar-samar gelap
+LINDAP|Redup; samar, tentang cahaya
 TEMARAM|Agak gelap, seperti lampu taman
 SENANDIKA|Percakapan tokoh dengan dirinya sendiri
 KELINDAN|Benang yang baru dipintal; erat menjadi satu
@@ -44,7 +40,91 @@ ADIDAYA|Negara superpower
 SENARAI|Daftar
 KASTA|Golongan sosial turun-temurun
 JUMANTARA|Langit; awang-awang
-DIRGANTARA|Ruang angkasa di sekitar bumi, dilindungi TNI AU
+DIRGANTARA|Ruang di sekeliling bumi, meliputi udara dan antariksa
+TAKSA|Bermakna ganda; ambigu
+LARAS|Serasi; juga bagian senapan
+RUMPANG|Berlubang; tidak lengkap, seperti teks isian
+ACUH|Peduli, meski sering dipakai terbalik
+GEMING|Ditambah awalan "ber-" artinya diam tidak bergerak
+ABSAH|Sah
+ABADI|Kekal
+ADICITA|Padanan ideologi
+AKSARA|Huruf
+ALUR|Rangkaian peristiwa cerita
+ARKAIS|Kuno, tidak lazim dipakai lagi
+AZALI|Kekal tanpa permulaan
+BAHARI|Berkenaan dengan laut
+BAHTERA|Perahu; kapal
+BENDERANG|Terang ...: sangat terang
+BESTARI|Luas pengetahuan dan baik budi
+BIDUK|Perahu kecil
+BIDUAN|Penyanyi
+BUANA|Dunia; jagat
+CEKATAN|Cepat dan mahir mengerjakan sesuatu
+CENAYANG|Dukun yang dapat berhubungan dengan makhluk halus
+DAHAGA|Haus
+DAKSA|Badan; tubuh, ada pada kata tuna-
+DARMA|Kewajiban; kebajikan
+DURJANA|Jahat; orang jahat
+DURSILA|Jahat; buruk kelakuan
+GANDRUNG|Tergila-gila; juga tari dari Banyuwangi
+GELIGA|Batu dari tubuh hewan; cerdas
+GULANA|Pasangan gundah
+HARIBAAN|Pangkuan
+ILUSTRASI|Gambar penjelas dalam buku
+INDIGO|Warna biru keunguan
+JATMIKA|Selalu sopan
+JELATA|Rakyat biasa
+JELITA|Cantik
+JENAMA|Padanan merek
+JUITA|Cantik; elok; kekasih
+KALBU|Hati
+KAWI|Bahasa Jawa Kuno; pujangga
+KENCANA|Emas; juga kereta raja
+KHATULISTIWA|Garis lintang nol derajat
+KIDUNG|Nyanyian; syair yang dinyanyikan
+LARA|Sedih; sakit
+LAZUARDI|Batu permata biru; warna biru langit
+LEMBAGA|Badan; organisasi
+LOKANANTA|Gamelan di kahyangan; juga studio rekaman di Surakarta
+LUGAS|Bersifat apa adanya
+MADAH|Pujian
+MAHARDIKA|Berilmu; bijak; merdeka
+MALAPETAKA|Bencana besar
+MAYAPADA|Dunia yang fana
+MUMPUNI|Mampu melaksanakan tugas dengan baik
+MUSABAB|Pasangan sebab
+NADIR|Titik terendah, lawan zenit
+NESTAPA|Sedih sekali
+NIRWANA|Tempat atau keadaan kebebasan sempurna
+PANCAROBA|Peralihan musim
+PRAHARA|Angin ribut; badai
+PRATALA|Bumi, dalam ragam sastra
+PURNAMA|Bulan bundar penuh
+PUSARA|Kuburan
+RAWI|Orang yang meriwayatkan hadis
+SAMSARA|Lingkaran kelahiran kembali; kesengsaraan
+SANUBARI|Hati nurani
+SARIRA|Tubuh; badan
+SELOKA|Pantun jenaka berisi sindiran
+SEMANTIK|Ilmu tentang makna kata
+SINTAKSIS|Ilmu tata kalimat
+SURYA|Matahari; juga sel penghasil listrik
+SYAHDU|Khidmat dan mulia; mengharukan
+TAMSIL|Persamaan dengan umpama
+TILAM|Kasur
+TUALANG|Kata dasar orang yang gemar mengembara
+ZAMRUD|Batu permata hijau
+ZENIT|Titik langit tepat di atas kepala
+NIRKABEL|Padanan wireless
+PINDAI|Padanan scan
+TAUTAN|Padanan link
+GALAT|Padanan error
+SALINDIA|Padanan slide presentasi
+PELATUK|Burung pemahat kayu; picu senapan
+PRAMUWISATA|Pemandu wisata
+PRAMUGARI|Pelayan perempuan di pesawat
+NARASUMBER|Orang yang memberi informasi dalam seminar
 @Bahasa dan sastra
 PALINDROM|Dibaca dari depan atau belakang sama saja, seperti "katak"
 ANAGRAM|"Batu" menjadi "buat" adalah contohnya
@@ -68,6 +148,31 @@ FABEL|Cerita dengan tokoh hewan
 ETIMOLOGI|Ilmu asal-usul kata
 LEKSIKON|Kosakata; kamus
 SITINURBAYA|Novel Marah Rusli tentang kasih tak sampai (dua kata digabung)
+ALEGORI|Cerita kiasan
+ALITERASI|Pengulangan bunyi konsonan
+ASONANSI|Pengulangan bunyi vokal
+ANAFORA|Pengulangan kata di awal baris
+ANTOLOGI|Kumpulan karya tulis pilihan
+APOSTROF|Tanda penyingkat pada kata "'kan"
+DIKSI|Pilihan kata
+ELIPSIS|Tanda titik tiga
+FONEM|Satuan bunyi terkecil pembeda makna
+MORFEM|Satuan bentuk bahasa terkecil yang bermakna
+HOMOFON|Sama bunyi beda ejaan, seperti "bank" dan "bang"
+HOMOGRAF|Sama ejaan beda lafal, seperti "apel" buah dan "apel" pagi
+OKSIMORON|Gabungan kata berlawanan, seperti "ramai dalam sunyi"
+PARAFRASA|Pengungkapan kembali dengan kata lain
+SARKASME|Sindiran yang kasar
+SATIRE|Karya yang menyindir keadaan
+SINEKDOKE|Majas sebagian untuk keseluruhan
+REPETISI|Pengulangan
+VERBA|Kata kerja
+NOMINA|Kata benda
+ADJEKTIVA|Kata sifat
+PRONOMINA|Kata ganti
+HAIKU|Puisi Jepang 17 suku kata
+HIKAYAT|Prosa Melayu lama tentang kisah kepahlawanan
+TRILOGI|Karya dalam tiga bagian
 @Sains
 KATALIS|Mempercepat reaksi tanpa ikut habis
 ISOTOP|Atom unsur sama dengan jumlah neutron berbeda
@@ -105,6 +210,56 @@ STALAGMIT|Tumbuh dari lantai gua
 SIMBIOSIS|Hubungan erat dua makhluk berbeda jenis
 ENDEMIK|Hanya hidup di satu wilayah tertentu
 NOKTURNAL|Aktif pada malam hari
+AORTA|Pembuluh nadi terbesar
+ANTIBODI|Pelawan antigen dalam tubuh
+LEUKOSIT|Sel darah putih
+ERITROSIT|Sel darah merah
+FEMUR|Tulang paha
+HUMERUS|Tulang lengan atas
+STERNUM|Tulang dada
+MANDIBULA|Tulang rahang bawah
+KOKLEA|Rumah siput di telinga
+MELANIN|Pigmen pewarna kulit
+KERATIN|Protein penyusun rambut dan kuku
+MEIOSIS|Pembelahan sel kelamin
+SITOPLASMA|Cairan pengisi sel di luar inti
+KLOROPLAS|Tempat fotosintesis di dalam sel
+STOMATA|Mulut daun
+XILEM|Pengangkut air pada tumbuhan
+FLOEM|Pengangkut hasil fotosintesis
+FERUM|Asal lambang Fe untuk besi
+PLUMBUM|Asal lambang Pb untuk timbal
+STANUM|Asal lambang Sn untuk timah
+KUPRUM|Asal lambang Cu untuk tembaga
+TITANIUM|Unsur berlambang Ti, kuat dan ringan
+URANIUM|Bahan bakar reaktor nuklir
+NEON|Gas mulia untuk lampu reklame
+ARGON|Gas mulia terbanyak di atmosfer
+KATODE|Lawan anode
+ANODE|Lawan katode
+KUARK|Penyusun proton dan neutron
+FISI|Pembelahan inti atom
+FUSI|Penggabungan inti atom, sumber energi Matahari
+INERSIA|Kelembaman
+KINETIK|Energi gerak
+REFRAKSI|Pembiasan cahaya
+DIFRAKSI|Pelenturan gelombang
+SUBLIMASI|Perubahan padat langsung menjadi gas
+VISKOSITAS|Kekentalan zat cair
+KALDERA|Kawah besar akibat runtuhnya gunung api
+EPISENTRUM|Titik di permukaan tepat di atas pusat gempa
+FUMAROL|Lubang gas di gunung api
+OBSIDIAN|Kaca alami dari lava yang cepat membeku
+BASAL|Batuan beku gelap dari lava
+ASTEROID|Benda berbatu yang banyak di antara Mars dan Jupiter
+PULSAR|Bintang neutron yang memancarkan denyut
+PARALAKS|Cara mengukur jarak bintang dari pergeseran semu
+SOLSTIS|Matahari mencapai titik balik utara atau selatan
+GANYMEDE|Satelit terbesar di tata surya
+TITAN|Satelit terbesar Saturnus
+HERPETOLOGI|Ilmu tentang reptil dan amfibi
+ORNITOLOGI|Ilmu tentang burung
+ENTOMOLOGI|Ilmu tentang serangga
 @Matematika dan logika
 PRIMA|Bilangan yang hanya habis dibagi satu dan dirinya
 HIPOTENUSA|Sisi miring segitiga siku-siku
@@ -119,6 +274,16 @@ AKSIOMA|Kebenaran yang diterima tanpa bukti
 BINER|Bilangan berbasis dua
 MEDIAN|Nilai tengah data yang sudah diurutkan
 MODUS|Nilai yang paling sering muncul, juga akal bulus
+DIAMETER|Dua kali jari-jari
+TANGEN|Sinus dibagi kosinus
+MATRIKS|Susunan bilangan dalam baris dan kolom
+INTEGRAL|Kebalikan turunan
+VEKTOR|Besaran yang punya nilai dan arah
+SKALAR|Besaran yang hanya punya nilai
+ASIMTOT|Garis yang didekati kurva tanpa pernah disentuh
+POLIGON|Bangun datar bersisi banyak
+TEOREMA|Pernyataan yang harus dibuktikan
+EUKLIDES|Bapak geometri dari Aleksandria
 @Sejarah dan dunia
 RENAISANS|Zaman kelahiran kembali di Eropa
 GUTENBERG|Tokoh mesin cetak dari Mainz
@@ -143,6 +308,40 @@ THIMPHU|Ibu kota Bhutan
 WINDHOEK|Ibu kota Namibia
 MARIANA|Palung terdalam di dunia
 BAIKAL|Danau terdalam di dunia
+ARCHIMEDES|Berseru "Eureka!"
+ARISTOTELES|Guru Aleksander Agung
+CLEOPATRA|Ratu terakhir Mesir kuno
+SPARTA|Musuh Athena dalam Perang Peloponnesos
+KARTAGO|Kota Hannibal, musuh Romawi
+VERSAILLES|Istana Louis XIV dan perjanjian tahun 1919
+GUERNICA|Lukisan antiperang Picasso
+HIEROGLIF|Tulisan bergambar Mesir kuno
+SAMURAI|Kesatria Jepang
+SHOGUN|Panglima militer penguasa Jepang masa lalu
+VIKING|Pelaut penjelajah dari Skandinavia
+GANDHI|Tokoh perjuangan tanpa kekerasan dari India
+NOBEL|Penemu dinamit yang mewariskan hadiah bergengsi
+DARWIN|Penulis "On the Origin of Species"
+EINSTEIN|Perumus E = mc kuadrat
+CURIE|Marie, peraih dua Nobel di dua bidang sains
+KEPLER|Perumus tiga hukum gerak planet
+MENDEL|Biarawan pelopor genetika dengan kacang ercis
+MENDELEYEV|Penyusun tabel periodik dari Rusia
+TOLSTOY|Penulis "War and Peace"
+CERVANTES|Penulis "Don Quixote"
+HOMER|Penyair "Iliad" dan "Odyssey"
+VIVALDI|Penggubah "The Four Seasons"
+BEETHOVEN|Tetap menggubah simfoni walau tuli
+TALLINN|Ibu kota Estonia
+VILNIUS|Ibu kota Lituania
+LJUBLJANA|Ibu kota Slovenia
+KATHMANDU|Ibu kota Nepal
+ANTANANARIVO|Ibu kota Madagaskar
+TITICACA|Danau tinggi di perbatasan Peru dan Bolivia
+KASPIA|Danau terluas di dunia yang disebut laut
+ACONCAGUA|Gunung tertinggi di Amerika Selatan
+KILIMANJARO|Gunung tertinggi di Afrika
+ATACAMA|Gurun sangat kering di Cile
 @Indonesia mendalam
 SUTASOMA|Kitab sumber semboyan Bhinneka Tunggal Ika
 PRAPANCA|Nama empu penulis kakawin tentang Majapahit
@@ -157,9 +356,31 @@ SAMALAS|Gunung di Lombok yang meletus dahsyat pada 1257
 TAMBORA|Letusannya memicu "tahun tanpa musim panas" 1816
 MULTATULI|Nama pena penulis Max Havelaar
 LINGGARJATI|Perundingan di Kuningan, 1946
-RENVILLE|Perundingan di atas kapal perang Amerika, 1948
-SAYUTI|Pengetik naskah proklamasi, bermarga Melik
+RENVILLE|Perundingan di atas kapal Amerika, 1948
+SAYUTI|... Melik, pengetik naskah proklamasi
 MAEDA|Laksamana Jepang yang rumahnya dipakai merumuskan proklamasi
 LAGALIGO|Epos raksasa dari tanah Bugis
 NAGARI|Kesatuan masyarakat adat Minangkabau, setingkat desa
 PINISEPUH|Orang yang dituakan dalam masyarakat Jawa
+PURNAWARMAN|Raja Tarumanagara yang jejak kakinya ada di prasasti Ciaruteun
+KERTANEGARA|Raja terakhir Singasari
+JAYABAYA|Raja Kediri yang terkenal dengan ramalannya
+ADITYAWARMAN|Raja Pagaruyung
+PAGARUYUNG|Kerajaan Minangkabau di Tanah Datar
+PAJAJARAN|Kerajaan Sunda yang berpusat di Pakuan
+KALINGGA|Kerajaan Ratu Shima
+AIRLANGGA|Raja Kahuripan, juga nama universitas di Surabaya
+CUTNYAKDHIEN|Pahlawan perempuan dari Aceh Besar (tiga kata digabung)
+MARTHA|... Christina Tiahahu, pejuang muda dari Maluku
+DAENDELS|Gubernur jenderal pembangun Jalan Raya Pos
+RAFFLES|Penulis "The History of Java"
+DOUWES|Eduard ... Dekker, nama asli Multatuli
+TRINIL|Tempat Dubois menemukan Manusia Jawa
+DUBOIS|Penemu fosil Manusia Jawa
+LIANGBUA|Gua tempat Homo floresiensis ditemukan (dua kata digabung)
+KAKAWIN|Puisi Jawa Kuno berirama India
+PARARATON|Kitab raja-raja tentang Ken Arok
+KASADA|Upacara melarung sesaji ke kawah Bromo
+RAMBUSOLO|Upacara pemakaman Toraja (dua kata digabung)
+NOKEN|Tas rajut Papua yang diakui UNESCO
+MARAWIS|Musik perkusi bernapaskan Islam
