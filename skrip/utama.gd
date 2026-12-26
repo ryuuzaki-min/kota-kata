@@ -44,6 +44,8 @@ var _letus := 0.0
 var _diam := 0.0
 var _lambat := 0.0
 var _tw_pesan: Tween
+var _nama_ketik: Callable  ## sah selama kotak nama terbuka
+var _urutan := 0
 
 func _ready():
 	get_tree().auto_accept_quit = true
@@ -181,9 +183,14 @@ func _isi_judul():
 		var q := VBoxContainer.new(); q.set_anchors_preset(Control.PRESET_FULL_RECT); q.alignment = BoxContainer.ALIGNMENT_CENTER; q.mouse_filter = Control.MOUSE_FILTER_IGNORE; _isi(q, -14); b.add_child(q)
 		q.add_child(Gaya.label(str(n), 92, 800, Gaya.TINTA, true))
 		q.add_child(Gaya.label("pertanyaan", 32, 600, Gaya.TINTA, true))
-		var rekor: int = _atur("skor%d" % n, -1)
-		var ket := Gaya.label(UKURAN[i][1] if rekor < 0 else "%s, rekor %d benar" % [UKURAN[i][1], rekor], 28, 500, Gaya.TINTA, true)
+		var rk: Array = _atur("rekor%d" % n, [])
+		var ket := Gaya.label(UKURAN[i][1] if rk.is_empty() else "%s, rekor %s" % [UKURAN[i][1], ribu(rk[0].nilai)], 28, 500, Gaya.TINTA, true)
 		q.add_theme_constant_override("separation", -8); q.add_child(ket)
+	var pm := HBoxContainer.new(); _isi(pm, 12); d.add_child(pm)
+	var nm: String = _atur("nama", "")
+	for x in [Gaya.tombol("Isi nama pemain" if nm == "" else "Pemain: " + nm, Gaya.KUNING, func(): suara.putar("pilih"); _tanya_nama(_isi_judul), 32, 92),
+			Gaya.tombol("Papan rekor", Gaya.KUNING, func(): suara.putar("pilih"); _papan_rekor(50), 32, 92)]:
+		x.size_flags_horizontal = Control.SIZE_EXPAND_FILL; pm.add_child(x)
 	var o := HBoxContainer.new(); _isi(o, 12); d.add_child(o)
 	for x in _tombol_setelan(): o.add_child(x)
 
@@ -238,7 +245,84 @@ func _lanjut():
 	judul.visible = false
 	ke_kota()
 
+## Ribuan dipisah titik: 1234 menjadi 1.234.
+static func ribu(n: int) -> String:
+	var t := str(n)
+	for i in range(t.length() - 3, 0, -3): t = t.insert(i, ".")
+	return t
+
+## Kotak nama dengan papan ketik sendiri, karena papan ketik bawaan HP tidak selalu muncul di web.
+func _tanya_nama(lalu: Callable):
+	var v := _kotak_atas("Siapa nama pemainnya?")
+	var isi := [_atur("nama", "")]
+	var l := Gaya.label("", 72, 800, Gaya.MERAH, true); l.custom_minimum_size.y = 110; v.add_child(l)
+	v.add_child(Gaya.label("Nama panggilan saja, 2 sampai 12 huruf atau angka", 30, 500, Gaya.PUDAR, true))
+	var simpan := Gaya.tombol("Simpan", Gaya.HIJAU, func():
+		_setel("nama", isi[0].strip_edges()); suara.putar("bangun"); _kosongkan_atas(); lalu.call(), 42, 120, Gaya.KERTAS)
+	var segar := func():
+		l.text = isi[0] + "_" if isi[0].length() < 12 else isi[0]
+		simpan.disabled = isi[0].strip_edges().length() < 2
+	_nama_ketik = func(h: String):
+		if h == "OK":
+			if not simpan.disabled: simpan.pressed.emit()
+			return
+		isi[0] = isi[0].left(-1) if h == "<" else Nilai.rapikan(isi[0] + h)
+		segar.call()
+	for brs in ["1234567890", "QWERTYUIOP", "ASDFGHJKL", "ZXCVBNM<"]:
+		var h := HBoxContainer.new(); _isi(h, 7); h.alignment = BoxContainer.ALIGNMENT_CENTER; v.add_child(h)
+		for c in brs:
+			var k := Gaya.tombol("Hapus" if c == "<" else c, Color.WHITE if c != "<" else Gaya.GARIS, func(): suara.putar("ketik"); _nama_ketik.call(c), 30 if c == "<" else 44, 104)
+			for sb in ["normal", "hover", "pressed"]:
+				var q: StyleBoxFlat = k.get_theme_stylebox(sb); q.content_margin_left = 0; q.content_margin_right = 0
+			k.custom_minimum_size.x = 76 if c != "<" else 160
+			h.add_child(k)
+	v.add_child(Gaya.tombol("Spasi", Color.WHITE, func(): suara.putar("ketik"); _nama_ketik.call(" "), 34, 90))
+	v.add_child(simpan)
+	v.add_child(Gaya.tombol("Batal", Gaya.GARIS, _kosongkan_atas, 36, 100))
+	segar.call()
+
+func _papan_rekor(n: int):
+	var v := _kotak_atas("Papan rekor")
+	var tb := HBoxContainer.new(); _isi(tb, 12); v.add_child(tb)
+	for u in UKURAN:
+		var m: int = u[0]
+		var b := Gaya.tombol(str(m), Gaya.KUNING if m == n else Gaya.GARIS, func(): suara.putar("pilih"); _papan_rekor(m), 40, 96)
+		b.size_flags_horizontal = Control.SIZE_EXPAND_FILL; tb.add_child(b)
+	var rk: Array = _atur("rekor%d" % n, [])
+	if rk.is_empty():
+		var lama: int = _atur("skor%d" % n, -1)
+		var k := Gaya.label("Belum ada rekor untuk kota %d pertanyaan." % n + ("" if lama < 0 else " Sebelum ada nilai huruf, terbaikmu %d kata benar." % lama), 36, 500, Gaya.PUDAR, true)
+		k.autowrap_mode = TextServer.AUTOWRAP_WORD_SMART; k.custom_minimum_size.y = 160; k.vertical_alignment = VERTICAL_ALIGNMENT_CENTER; v.add_child(k)
+	else:
+		var gr := GridContainer.new(); gr.columns = 4; gr.add_theme_constant_override("h_separation", 22); gr.add_theme_constant_override("v_separation", 6); v.add_child(gr)
+		for i in rk.size():
+			var r: Dictionary = rk[i]
+			var w := Gaya.MERAH if i == 0 else Gaya.TINTA
+			var a := Gaya.label("%d. %s" % [i + 1, r.nama], 36, 700, w); a.size_flags_horizontal = Control.SIZE_EXPAND_FILL; gr.add_child(a)
+			gr.add_child(Gaya.label(ribu(r.nilai), 36, 800, w))
+			gr.add_child(Gaya.label("%d benar" % r.benar, 30, 500, Gaya.PUDAR))
+			gr.add_child(Gaya.label("%d mnt" % ceili(r.detik / 60.0), 30, 500, Gaya.PUDAR))
+	v.add_child(Gaya.tombol("Cara penilaian", Gaya.KUNING, func(): suara.putar("pilih"); _cara_nilai(func(): _papan_rekor(n)), 38, 105))
+	v.add_child(Gaya.tombol("Tutup", Gaya.GARIS, _kosongkan_atas, 40, 110))
+
+func _cara_nilai(kembali: Callable):
+	var v := _kotak_atas("Cara penilaian")
+	var al := HFlowContainer.new(); al.alignment = FlowContainer.ALIGNMENT_CENTER; al.add_theme_constant_override("h_separation", 8); al.add_theme_constant_override("v_separation", 8); v.add_child(al)
+	for n in Nilai.KELOMPOK:
+		for h in Nilai.KELOMPOK[n]:
+			var p := PanelContainer.new(); p.custom_minimum_size = Vector2(84, 92)
+			p.add_theme_stylebox_override("panel", Gaya.kotak(Color.WHITE, 12, 6, Gaya.GARIS, 8)); al.add_child(p)
+			var a := Gaya.label(h, 46, 800); p.add_child(a)
+			var b := Gaya.label(str(n), 26, 700, Gaya.MERAH); b.horizontal_alignment = HORIZONTAL_ALIGNMENT_RIGHT; b.vertical_alignment = VERTICAL_ALIGNMENT_BOTTOM; b.size_flags_vertical = Control.SIZE_FILL; p.add_child(b)
+	for t in ["Nilai kata adalah jumlah nilai hurufnya, dikali tingkat: Kampung 1, Pasar 2, Kantor 3, Menara 4.",
+			"Huruf di persilangan dihitung untuk kedua kata. Kata yang salah bernilai 0, tanpa pengurangan.",
+			"Huruf yang dibuka dengan kopi bernilai 0. Kata yang ditanyakan ke warung bernilai setengah.",
+			"Nilai baru dihitung setelah jawaban diserahkan. Kalau nilainya sama, yang lebih cepat di atas."]:
+		var l := Gaya.label(t, 34, 500); l.autowrap_mode = TextServer.AUTOWRAP_WORD_SMART; v.add_child(l)
+	v.add_child(Gaya.tombol("Kembali", Gaya.GARIS, kembali, 40, 110))
+
 func _pilih_baru(n: int):
+	if _atur("nama", "") == "": suara.putar("pilih"); _tanya_nama(func(): _pilih_baru(n)); return
 	suara.putar("pilih"); suara.musik(_atur("musik", true))
 	if not _contoh and g and g.isi.size() > 0:
 		var v := _kotak_atas("Bongkar kota lama?")
@@ -459,11 +543,14 @@ func _kopi():
 	var c = g.minum_kopi(kata, g.sel_kata(kata)[kursor])
 	if c == null: return
 	suara.putar("pilih")
+	if g.dipakai == 1: kabari("Huruf dari kopi bernilai 0", 3)
 	kursor = g.sel_kata(kata).find(c)
 	_maju(g.sel_kata(kata), true); g.simpan(); _bangun()
 
 func _warung():
-	if g.tanya_warung(kata) != "": suara.putar("pilih"); g.simpan(); _segar()
+	if g.tanya_warung(kata) == "": return
+	suara.putar("pilih"); g.simpan(); _segar()
+	if g.buka_acak.size() == 1: kabari("Kata yang ditanyakan ke warung bernilai setengah", 3)
 
 func _buka_rahasia():
 	suara.putar("pilih")
@@ -481,7 +568,7 @@ func _tata_pesan(): pesan.size.y = 0
 
 # --- Lapisan atas ---
 func _kosongkan_atas():
-	_b_tahan = null; _tahan = -1; _mundur = -1
+	_b_tahan = null; _tahan = -1; _mundur = -1; _nama_ketik = Callable()
 	for c in atas.get_children(): atas.remove_child(c); c.queue_free()
 
 func _kotak_atas(t: String, gelap := 0.5) -> VBoxContainer:
@@ -501,6 +588,7 @@ func _menu():
 	v.add_child(Gaya.tombol("Lanjut main", Gaya.HIJAU, _kosongkan_atas, 42, 120, Gaya.KERTAS))
 	v.add_child(Gaya.tombol("Daftar pertanyaan", Gaya.KUNING, _daftar, 42, 120))
 	v.add_child(Gaya.tombol("Serahkan jawaban", Color("9cc5b4"), func(): suara.putar("pilih"); _tawarkan(), 42, 120))
+	v.add_child(Gaya.tombol("Cara penilaian", Gaya.KUNING, func(): suara.putar("pilih"); _cara_nilai(_menu), 42, 120))
 	v.add_child(Gaya.tombol("Ke layar awal", Gaya.GARIS, func(): g.simpan(); ke_judul(), 42, 120))
 	var h := HBoxContainer.new(); _isi(h, 12); v.add_child(h)
 	for x in _tombol_setelan(): h.add_child(x)
@@ -544,19 +632,21 @@ func _serahkan():
 	Permainan.hapus()
 	var h := g.nilai()
 	var skor := h.count(true)
-	var kunci := "skor%d" % g.jumlah
-	var rekor: bool = skor > int(_atur(kunci, -1))
-	if rekor: _setel(kunci, skor)
+	var kunci := "rekor%d" % g.jumlah
+	var rk: Array = _atur(kunci, []).duplicate()
+	var nama: String = _atur("nama", "")
+	_urutan = Nilai.masuk(rk, {"nama": nama if nama != "" else "PEMAIN", "nilai": g.total(h), "benar": skor, "detik": g.detik, "tanggal": Time.get_date_string_from_system()})
+	if _urutan > 0: _setel(kunci, rk)
 	await get_tree().create_timer(2.8).timeout
 	if layar != TAMAT: return
 	kota.hari_ke = 1; kota.nilaikan(h)
 	if skor < g.jumlah: suara.putar("kembang")
 	await get_tree().create_timer(2.6).timeout
 	if layar != TAMAT: return
-	_hasil(h, rekor)
+	_hasil(h, true)
 	_mundur = 30.0
 
-func _hasil(h: Array, rekor: bool):
+func _hasil(h: Array, pertama: bool):
 	_baca_kunci = false
 	var skor := h.count(true)
 	var v := _kotak_atas("Sempurna!" if skor == g.jumlah else ("Kotamu berdiri" if skor * 2 >= g.jumlah else "Kota yang nekat"), 0.15)
@@ -565,7 +655,13 @@ func _hasil(h: Array, rekor: bool):
 	else: atas.get_child(1).offset_top = lu.y * 0.4
 	var ada: int = g.papan.rahasia.filter(func(x): return x.j != "").size()
 	var kena: int = range(g.rahasia_isi.size()).filter(func(k): return g.rahasia_benar(k)).size()
-	for x in [["%d dari %d" % [skor, g.jumlah], "kata benar" + (", rekor baru" if rekor else "")], [_waktu(g.detik), "waktu bermain"],
+	var tot := g.total(h)
+	var ln := Gaya.label(ribu(tot), 120, 800, Gaya.MERAH, true); v.add_child(ln)
+	if pertama:
+		ln.text = "0"
+		ln.create_tween().tween_method(func(x: float): ln.text = ribu(int(x)), 0.0, float(tot), 1.4).set_ease(Tween.EASE_OUT).set_trans(Tween.TRANS_CUBIC)
+	v.add_child(Gaya.label("Rekor baru kota %d" % g.jumlah if _urutan == 1 else ("Urutan %d di papan rekor kota %d" % [_urutan, g.jumlah] if _urutan > 1 else "nilai"), 38, 700, Gaya.HIJAU, true))
+	for x in [["%d dari %d" % [skor, g.jumlah], "kata benar"], [_waktu(g.detik), "waktu bermain"],
 			[str(g.dipakai), "bantuan dipakai"], ["%d dari %d" % [kena, ada], "kata rahasia tepat"]]:
 		var b := HBoxContainer.new(); _isi(b, 20); v.add_child(b)
 		var a := Gaya.label(x[0], 44, 800, Gaya.MERAH); a.custom_minimum_size.x = 340; a.horizontal_alignment = HORIZONTAL_ALIGNMENT_RIGHT; b.add_child(a)
@@ -590,7 +686,7 @@ func _kunci_jawaban(h: Array):
 		for i in g.jumlah:
 			if h[i] != lulus: continue
 			var w: Dictionary = g.papan.kata[i]
-			var t := "%s: %s" % [w.j, w.s]
+			var t := "%s%s: %s" % [w.j, ", nilai %d" % g.nilai_kata(i) if lulus else "", w.s]
 			if not lulus and g.tulisan(i).count("_") < w.j.length(): t += " (jawabanmu %s)" % g.tulisan(i)
 			var l := Gaya.label(t, 33, 500); l.autowrap_mode = TextServer.AUTOWRAP_WORD_SMART; d.add_child(l)
 	v.add_child(Gaya.tombol("Kembali ke hasil", Gaya.GARIS, func(): _hasil(h, false), 40, 110))
@@ -704,6 +800,11 @@ func _ketuk(p: Vector2):
 func _papan_ketik(e: InputEventKey):
 	_diam = 0
 	if e.keycode == KEY_ESCAPE: _kembali(); return
+	if _nama_ketik.is_valid():
+		if e.keycode == KEY_BACKSPACE: _nama_ketik.call("<")
+		elif e.keycode == KEY_ENTER: _nama_ketik.call("OK")
+		elif e.unicode > 0: _nama_ketik.call(char(e.unicode))
+		return
 	if layar != SOAL: return
 	if e.keycode == KEY_BACKSPACE: _ketik("<")
 	elif e.keycode == KEY_ENTER: _loncat(1)

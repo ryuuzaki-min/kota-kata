@@ -15,7 +15,12 @@ func eja(w: int, j: String):
 func _init():
 	var a := OS.get_cmdline_user_args(); d = a[0]; var n := int(a[1])
 	u = load("res://utama.tscn").instantiate(); root.add_child(u)
-	await tunggu(2.5); await u._baru(n); await tunggu(3.5)
+	await tunggu(2.5); u._pilih_baru(n); await tunggu(.4)
+	print("nama ditanya: ", u._nama_ketik.is_valid()); u._nama_ketik.call("OK"); print("nama kosong ditolak: ", u._nama_ketik.is_valid())
+	for h in "BUDI 7": u._nama_ketik.call(h)
+	await foto("0-nama"); u._kosongkan_atas(); u._setel("nama", "BUDI 7"); u._isi_judul(); await tunggu(.4); await foto("0-judul")
+	u._cara_nilai(u._menu); await tunggu(.4); await foto("0-cara"); u._kosongkan_atas()
+	await u._baru(n); await tunggu(3.5)
 	var c: Vector2i = u.g.sel_kata(3)[1]
 	await ketuk(u.kam.unproject_position(Vector3(c.x + .5, .14, c.y + .5)))
 	await tunggu(1.5)
@@ -41,5 +46,6 @@ func _init():
 	u._serahkan(); await tunggu(5.0); await foto("5-runtuh"); await tunggu(2.5); await foto("6-hasil")
 	print("benar ", u.g.nilai().count(true))
 	u._kunci_jawaban(u.g.nilai()); await tunggu(.4); await foto("7-kunci"); print("hitung mundur berhenti: ", u._mundur < 0)
+	u._papan_rekor(n); await tunggu(.4); await foto("7-rekor"); print("nilai ", u.g.total(u.g.nilai()), " rekor ", u._atur("rekor%d" % n, []))
 	u._hasil(u.g.nilai(), false); u._mundur = .2; await tunggu(3); await foto("8-reset"); print("reset layar ", u.layar, " simpanan ", FileAccess.file_exists("user://kota.dat"))
 	quit()

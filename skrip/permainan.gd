@@ -119,6 +119,21 @@ func nilai() -> Array:
 	for w in jumlah: a.append(tulisan(w) == papan.kata[w].j)
 	return a
 
+func tingkat(w: int) -> int: return int(papan.kata[w].k) * 4 / int(papan.pusat.size())
+
+## Nilai satu kata kalau benar: jumlah nilai huruf dikali tingkat. Huruf kopi bernilai 0, kata yang ditanyakan ke warung setengah.
+## Jangan ditampilkan sebelum jawaban diserahkan, karena membocorkan hurufnya.
+func nilai_kata(w: int) -> int:
+	var n := 0
+	for c in sel_kata(w): if not kunci.has(c): n += Nilai.huruf(benar[c])
+	n *= tingkat(w) + 1
+	return n / 2 if buka_acak.has(w) else n
+
+func total(h: Array) -> int:
+	var n := 0
+	for w in jumlah: if h[w]: n += nilai_kata(w)
+	return n
+
 func distrik_penuh(k: int) -> bool:
 	for i in jumlah: if papan.kata[i].k == k and not penuh(i): return false
 	return true

@@ -11,7 +11,10 @@ with sync_playwright() as p:
     g=c.pages[0];log=[]
     g.on('console',lambda m:log.append(m.text) if m.type in('error','warning') else None);g.on('pageerror',lambda e:log.append('JS '+str(e)))
     g.goto('http://127.0.0.1:8123/');t=time.time();time.sleep(14);g.screenshot(path=F+'/w1.png')
-    g.touchscreen.tap(105,687);time.sleep(9);g.screenshot(path=F+'/w2.png')
+    g.touchscreen.tap(105,640);time.sleep(1.5)
+    for h in 'budi': g.keyboard.press(h);time.sleep(.25)
+    g.screenshot(path=F+'/w1b.png');g.keyboard.press('Enter')
+    time.sleep(9);g.screenshot(path=F+'/w2.png')
     g.touchscreen.tap(130,400);time.sleep(4);g.screenshot(path=F+'/w3.png')
     for x,y in((60,785),(140,785)): g.touchscreen.tap(x,y);time.sleep(.5)
     time.sleep(3);g.screenshot(path=F+'/w4.png')
