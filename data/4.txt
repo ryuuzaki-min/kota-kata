@@ -1,0 +1,165 @@
+@Kosakata langka
+ADIWARNA|Indah sekali; bagus sekali
+ANINDITA|Sempurna, tanpa cela (Sanskerta)
+ARUNIKA|Cahaya matahari pagi
+SWASTAMITA|Pemandangan saat matahari terbenam
+NAYANIKA|Mata yang indah dan memancarkan daya tarik
+RENJANA|Rasa hati yang kuat, seperti cinta atau rindu
+AMERTA|Abadi; tidak dapat mati
+NIRMALA|Tanpa cacat; bersih; suci
+BASKARA|Matahari, dalam ragam sastra
+CANDRA|Bulan, dalam ragam sastra
+KARTIKA|Bintang, dalam ragam sastra
+TIRTA|Air, dalam ragam sastra
+BAYU|Angin, dalam ragam sastra
+PAWANA|Angin juga, tetapi bukan bayu
+WANA|Hutan, dalam ragam sastra
+SAMIRANA|Angin sepoi, dalam ragam sastra
+PUSPA|Bunga, dalam ragam sastra
+SASMITA|Isyarat halus dalam budaya Jawa
+LINDAP|Teduh; samar-samar gelap
+TEMARAM|Agak gelap, seperti lampu taman
+SENANDIKA|Percakapan tokoh dengan dirinya sendiri
+KELINDAN|Benang yang baru dipintal; erat menjadi satu
+MANGKUS|Mustajab; padanan efektif
+SANGKIL|Berdaya guna; padanan efisien
+RISAK|Mengusik; padanan bully
+WARGANET|Padanan netizen
+PRAMUSAJI|Padanan waiter
+NARAHUBUNG|Padanan contact person
+LEWAH|Berlebih-lebihan; pasangan "mewah"
+GALIR|Longgar tidak ketat, atau lancar tanpa hambatan
+JEMAWA|Angkuh; congkak
+CULAS|Curang; tidak jujur
+DEGIL|Keras kepala; bengal
+SAHIH|Sah; benar; teruji
+MUSKIL|Sukar; pelik
+NISBI|Relatif; lawan mutlak
+BANAL|Dangkal dan biasa sekali
+ABSURD|Tidak masuk akal
+AMBIGU|Bermakna lebih dari satu
+PARIPURNA|Lengkap; rapat DPR yang dihadiri semua anggota
+SUBTIL|Halus sehingga sukar ditangkap
+ADIDAYA|Negara superpower
+SENARAI|Daftar
+KASTA|Golongan sosial turun-temurun
+JUMANTARA|Langit; awang-awang
+DIRGANTARA|Ruang angkasa di sekitar bumi, dilindungi TNI AU
+@Bahasa dan sastra
+PALINDROM|Dibaca dari depan atau belakang sama saja, seperti "katak"
+ANAGRAM|"Batu" menjadi "buat" adalah contohnya
+HIPERBOLA|Majas yang melebih-lebihkan
+LITOTES|Majas merendahkan diri
+IRONI|Majas sindiran halus dengan makna berlawanan
+METAFORA|Majas perbandingan langsung tanpa "seperti"
+EUFEMISME|Ungkapan penghalus
+PLEONASME|"Naik ke atas" dan "turun ke bawah" adalah contohnya
+EPONIM|Nama orang yang dipakai untuk menamai sesuatu
+AKRONIM|Singkatan yang dilafalkan sebagai kata
+HOMONIM|Sama lafal dan ejaan, beda makna, seperti "bisa"
+SINONIM|Persamaan kata
+ANTONIM|Lawan kata
+GURINDAM|Puisi lama dua baris karya Raja Ali Haji
+SONETA|Puisi empat belas baris
+PROLOG|Pembuka drama
+EPILOG|Penutup drama
+KLIMAKS|Puncak ketegangan cerita
+FABEL|Cerita dengan tokoh hewan
+ETIMOLOGI|Ilmu asal-usul kata
+LEKSIKON|Kosakata; kamus
+SITINURBAYA|Novel Marah Rusli tentang kasih tak sampai (dua kata digabung)
+@Sains
+KATALIS|Mempercepat reaksi tanpa ikut habis
+ISOTOP|Atom unsur sama dengan jumlah neutron berbeda
+NEUTRON|Partikel inti yang tak bermuatan
+FOTON|Partikel cahaya
+ENTROPI|Ukuran ketidakteraturan sistem
+OSMOSIS|Perpindahan air melalui membran semipermeabel
+MITOSIS|Pembelahan sel yang menghasilkan dua sel identik
+RIBOSOM|Pabrik protein di dalam sel
+MITOKONDRIA|Penghasil energi sel
+KROMOSOM|Manusia normalnya punya 23 pasang
+HEMOGLOBIN|Pengikat oksigen dalam sel darah merah
+TROMBOSIT|Keping darah yang membantu pembekuan
+ESOFAGUS|Kerongkongan
+EPIDERMIS|Lapisan kulit terluar
+SEREBRUM|Otak besar
+KLAVIKULA|Tulang selangka
+SKAPULA|Tulang belikat
+PATELA|Tempurung lutut
+WOLFRAM|Unsur berlambang W
+KALIUM|Unsur berlambang K
+NATRIUM|Unsur berlambang Na
+AURUM|Asal lambang Au untuk emas
+ARGENTUM|Asal lambang Ag untuk perak
+NEBULA|Awan gas dan debu tempat bintang lahir
+SUPERNOVA|Ledakan bintang masif di akhir hidupnya
+EKUINOKS|Saat panjang siang dan malam hampir sama
+AFELION|Titik terjauh Bumi dari Matahari
+PERIHELION|Titik terdekat Bumi dari Matahari
+LITOSFER|Lapisan batuan terluar bumi
+OZON|Lapisan pelindung dari sinar ultraviolet
+TEKTONIK|Jenis gempa akibat pergeseran lempeng
+STALAKTIT|Menggantung di langit-langit gua
+STALAGMIT|Tumbuh dari lantai gua
+SIMBIOSIS|Hubungan erat dua makhluk berbeda jenis
+ENDEMIK|Hanya hidup di satu wilayah tertentu
+NOKTURNAL|Aktif pada malam hari
+@Matematika dan logika
+PRIMA|Bilangan yang hanya habis dibagi satu dan dirinya
+HIPOTENUSA|Sisi miring segitiga siku-siku
+LOGARITMA|Kebalikan perpangkatan
+FAKTORIAL|Operasi bertanda seru
+FIBONACCI|Deret 1, 1, 2, 3, 5, 8
+PYTHAGORAS|Terkenal dengan a kuadrat tambah b kuadrat
+ALGORITMA|Urutan langkah penyelesaian masalah, dari nama Al-Khwarizmi
+SILOGISME|Dua premis, satu simpulan
+PARADOKS|"Kalimat ini bohong" adalah contohnya
+AKSIOMA|Kebenaran yang diterima tanpa bukti
+BINER|Bilangan berbasis dua
+MEDIAN|Nilai tengah data yang sudah diurutkan
+MODUS|Nilai yang paling sering muncul, juga akal bulus
+@Sejarah dan dunia
+RENAISANS|Zaman kelahiran kembali di Eropa
+GUTENBERG|Tokoh mesin cetak dari Mainz
+MAGELLAN|Memimpin armada keliling dunia pertama, tewas di Mactan
+GALILEO|Diadili karena mendukung Bumi mengelilingi Matahari
+COPERNICUS|Penggagas heliosentris dari Polandia
+SOCRATES|Filsuf Athena yang dihukum minum racun
+PLATO|Murid Socrates, guru Aristoteles
+DESCARTES|"Aku berpikir, maka aku ada"
+MACHIAVELLI|Penulis "Il Principe"
+NAPOLEON|Kalah di Waterloo
+WATERLOO|Tempat kekalahan terakhir Napoleon, kini di Belgia
+HIROSHIMA|Kota pertama yang dijatuhi bom atom
+APARTHEID|Politik pemisahan ras di Afrika Selatan
+MANDELA|Presiden kulit hitam pertama Afrika Selatan
+MESOPOTAMIA|Peradaban di antara Sungai Tigris dan Eufrat
+MACHUPICCHU|Kota Inka di pegunungan Peru (dua kata digabung)
+REYKJAVIK|Ibu kota Islandia
+ULANBATOR|Ibu kota Mongolia
+BRATISLAVA|Ibu kota Slowakia
+THIMPHU|Ibu kota Bhutan
+WINDHOEK|Ibu kota Namibia
+MARIANA|Palung terdalam di dunia
+BAIKAL|Danau terdalam di dunia
+@Indonesia mendalam
+SUTASOMA|Kitab sumber semboyan Bhinneka Tunggal Ika
+PRAPANCA|Nama empu penulis kakawin tentang Majapahit
+TANTULAR|Empu penulis Sutasoma
+TARUMANAGARA|Kerajaan Purnawarman di Jawa Barat
+KUTAI|Kerajaan Mulawarman di Kalimantan Timur
+SINGASARI|Kerajaan yang didirikan Ken Arok
+SANGIRAN|Situs manusia purba dekat Sragen
+WALLACE|Garis fauna di antara Kalimantan dan Sulawesi
+WEBER|Garis di timur Wallace
+SAMALAS|Gunung di Lombok yang meletus dahsyat pada 1257
+TAMBORA|Letusannya memicu "tahun tanpa musim panas" 1816
+MULTATULI|Nama pena penulis Max Havelaar
+LINGGARJATI|Perundingan di Kuningan, 1946
+RENVILLE|Perundingan di atas kapal perang Amerika, 1948
+SAYUTI|Pengetik naskah proklamasi, bermarga Melik
+MAEDA|Laksamana Jepang yang rumahnya dipakai merumuskan proklamasi
+LAGALIGO|Epos raksasa dari tanah Bugis
+NAGARI|Kesatuan masyarakat adat Minangkabau, setingkat desa
+PINISEPUH|Orang yang dituakan dalam masyarakat Jawa

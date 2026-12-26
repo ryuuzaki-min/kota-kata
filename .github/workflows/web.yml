@@ -1,0 +1,46 @@
+# Menguji, merakit versi web, lalu menerbitkannya ke GitHub Pages.
+name: Terbitkan versi web
+on:
+  push:
+    branches: [main]
+  workflow_dispatch:
+permissions:
+  contents: read
+  pages: write
+  id-token: write
+concurrency:
+  group: pages
+  cancel-in-progress: true
+jobs:
+  web:
+    runs-on: ubuntu-latest
+    env:
+      GODOT: 4.7.2
+    environment:
+      name: github-pages
+      url: ${{ steps.p.outputs.page_url }}
+    steps:
+      # Repo ini berformat SHA-256, yang belum didukung actions/checkout@v4.
+      - name: Ambil kode
+        run: git clone --depth 1 --branch "$GITHUB_REF_NAME" "https://github.com/$GITHUB_REPOSITORY" .
+      - name: Pasang Godot
+        run: |
+          B=https://github.com/godotengine/godot/releases/download/$GODOT-stable
+          curl -sSfL -o /tmp/g.zip $B/Godot_v$GODOT-stable_linux.x86_64.zip
+          unzip -q /tmp/g.zip -d /tmp/g && sudo mv /tmp/g/Godot_v$GODOT-stable_linux.x86_64 /usr/local/bin/godot
+          curl -sSfL -o /tmp/t.tpz $B/Godot_v$GODOT-stable_export_templates.tpz
+          D=~/.local/share/godot/export_templates/$GODOT.stable; mkdir -p $D
+          unzip -qoj /tmp/t.tpz 'templates/web_nothreads*' templates/version.txt -d $D && rm /tmp/t.tpz
+      - name: Uji
+        run: |
+          godot --headless --import || true
+          godot --headless -s uji/aturan.gd | tee /tmp/a.txt && grep -q LULUS /tmp/a.txt
+          godot --headless -s uji/susun.gd | tee /tmp/s.txt && grep -q LULUS /tmp/s.txt
+      - name: Rakit
+        run: sh alat/rakit_web.sh
+      - uses: actions/configure-pages@v5
+      - uses: actions/upload-pages-artifact@v3
+        with:
+          path: build/web
+      - id: p
+        uses: actions/deploy-pages@v4

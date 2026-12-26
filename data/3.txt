@@ -1,0 +1,165 @@
+@Peribahasa
+BELANG|Harimau mati meninggalkan ...
+GADING|Tak ada ... yang tak retak
+KETIAK|Lipatan di pangkal lengan, rawan bau
+NILA|Karena ... setitik, rusak susu sebelanga
+BELANGA|Asam di gunung, garam di laut, bertemu di ...
+RIAK|Gelombang kecil, tanda air tak dalam
+TONG|... kosong nyaring bunyinya
+SELUMBAR|Serpihan kayu halus yang menusuk jari
+ILALANG|Rumput tinggi yang membuat padang
+TEMBAGA|Logam kemerahan penghantar listrik
+LESUNG|Pasangan alu
+PELANDUK|Gajah bertarung lawan gajah, ... mati di tengah-tengah
+TITIAN|Jembatan kecil dari sebatang kayu
+SEKAM|Bagai api dalam ...
+PERIUK|Panci penanak nasi dari tanah liat
+PUNGGUK|Bagai ... merindukan bulan
+TUBA|Air susu dibalas dengan air ...
+PASAK|Besar ... daripada tiang
+ARANG|Menang jadi ..., kalah jadi abu
+DURI|Bagai ... dalam daging
+@Ungkapan
+KUTU|... buku: orang yang gemar membaca
+KAMBINGHITAM|Orang yang disalahkan atas kesalahan orang lain (dua kata digabung)
+BUAHTANGAN|Oleh-oleh (dua kata digabung)
+MEJAHIJAU|Pengadilan (dua kata digabung)
+KEPALABATU|Tidak mau menurut (dua kata digabung)
+BUNGATIDUR|Mimpi (dua kata digabung)
+GULUNGTIKAR|Bangkrut (dua kata digabung)
+NAIKDAUN|Mulai terkenal (dua kata digabung)
+TANGANKANAN|Orang kepercayaan (dua kata digabung)
+BESARKEPALA|Sombong karena dipuji (dua kata digabung)
+@Kosakata
+NISCAYA|Pasti; tentu
+SWAFOTO|Padanan resmi untuk selfie
+DARING|Padanan resmi untuk online
+LURING|Padanan resmi untuk offline
+UNDUH|Padanan resmi untuk download
+UNGGAH|Padanan resmi untuk upload
+GAWAI|Padanan resmi untuk gadget
+PRANALA|Padanan resmi untuk hyperlink
+SUREL|Padanan resmi untuk email
+PERANTI|Alat atau perkakas; ada yang lunak dan yang keras
+PELANTANG|Padanan resmi untuk mikrofon
+TETIKUS|Padanan resmi untuk mouse komputer
+ANTARIKSA|Ruang di luar atmosfer bumi
+FATAMORGANA|Genangan air semu di jalan yang panas
+LEMBAYUNG|Merah keunguan, warna langit senja
+SEMBILU|Kulit bambu yang tajam, kiasan rasa pedih
+BELANTARA|Hutan yang sangat luas
+CAKRAWALA|Kaki langit
+SAMUDRA|Laut yang sangat luas
+PALUNG|Bagian laut yang paling dalam
+DERMAGA|Tempat kapal bersandar
+MERCUSUAR|Menara pemandu kapal di malam hari
+NAKHODA|Pemimpin di kapal
+SAUDAGAR|Pedagang besar tempo dulu
+MUSAFIR|Orang yang sedang bepergian jauh
+PUJANGGA|Ahli sastra; pengarang syair
+MAESTRO|Orang yang sangat ahli dalam seni
+JENAKA|Lucu dan menggelitik
+CENDEKIA|Tajam pikiran; terpelajar
+ALIBI|Bukti bahwa terdakwa berada di tempat lain
+AMNESIA|Hilang ingatan
+INSOMNIA|Sulit tidur
+FOBIA|Ketakutan berlebihan terhadap sesuatu
+KLEPTOMANIA|Dorongan mencuri tanpa alasan
+PSEUDONIM|Nama samaran pengarang
+@Ilmu alam
+FOTOSINTESIS|Cara daun memasak dengan cahaya matahari
+KLOROFIL|Zat hijau daun
+HIDROGEN|Unsur paling ringan
+HELIUM|Gas pengisi balon yang bikin suara cempreng
+KARBON|Unsur penyusun intan dan arang
+RAKSA|Logam yang cair pada suhu ruang
+GEMPA|Getaran bumi yang dicatat seismograf
+MAGMA|Batuan cair di dalam perut bumi
+LAVA|Magma yang sudah keluar ke permukaan
+GERHANA|Terjadi saat Matahari, Bulan, dan Bumi segaris
+KOMET|Benda langit berekor
+GALAKSI|Kumpulan miliaran bintang
+GRAVITASI|Penyebab apel jatuh dalam kisah Newton
+METAMORFOSIS|Perubahan dari ulat menjadi kupu-kupu
+HERBIVORA|Hewan pemakan tumbuhan
+KARNIVORA|Hewan pemakan daging
+AMFIBI|Hidup di dua alam
+PANKREAS|Organ penghasil insulin
+INSULIN|Hormon pengatur gula darah
+RETINA|Lapisan mata penangkap cahaya
+TIBIA|Nama ilmiah tulang kering
+ENZIM|Protein yang mempercepat reaksi dalam tubuh
+BAROMETER|Pengukur tekanan udara
+MIKROSKOP|Alat untuk melihat kuman
+SONAR|Pelacak bawah air memakai gelombang bunyi
+@Dunia
+CANBERRA|Ibu kota Australia, bukan Sydney
+ANKARA|Ibu kota Turki, bukan Istanbul
+HANOI|Ibu kota Vietnam
+MANILA|Ibu kota Filipina
+SEOUL|Ibu kota Korea Selatan
+OSLO|Ibu kota Norwegia
+LISBON|Ibu kota Portugal
+BRASILIA|Ibu kota Brasil, bukan Rio
+OTTAWA|Ibu kota Kanada
+NAIROBI|Ibu kota Kenya
+NIL|Sungai panjang yang melintasi Mesir
+AMAZON|Hutan hujan terluas di dunia
+SAHARA|Gurun panas terluas di dunia
+EVEREST|Gunung tertinggi di dunia
+PASIFIK|Samudra terluas di dunia
+ROMA|Kota Colosseum
+AGRA|Kota Taj Mahal di India
+BAHT|Mata uang Thailand
+RUBEL|Mata uang Rusia
+WON|Mata uang Korea Selatan
+PESO|Mata uang Meksiko dan Filipina
+@Indonesia
+TOBA|Danau vulkanik terbesar di Indonesia
+KAPUAS|Sungai terpanjang di Indonesia
+KRAKATAU|Gunung di Selat Sunda yang meletus dahsyat pada 1883
+SEMERU|Gunung tertinggi di Pulau Jawa
+RINJANI|Gunung tertinggi di Pulau Lombok
+KERINCI|Gunung api tertinggi di Indonesia
+BUNAKEN|Taman laut di Sulawesi Utara
+SRIWIJAYA|Kerajaan maritim yang berpusat di Palembang
+MAJAPAHIT|Kerajaan Gajah Mada dan Hayam Wuruk
+PALAPA|Sumpah Gajah Mada, juga nama satelit
+CENDRAWASIH|Burung surga dari Papua
+MALEO|Burung Sulawesi yang mengubur telurnya di pasir
+ANOA|Kerbau kerdil dari Sulawesi
+BEKANTAN|Monyet berhidung panjang dari Kalimantan
+ULOS|Kain tenun khas Batak
+SONGKET|Kain tenun berbenang emas
+NGABEN|Upacara pembakaran jenazah di Bali
+SUBAK|Sistem pengairan sawah di Bali
+PINISI|Kapal layar kebanggaan orang Bugis
+SUDIRMAN|Jenderal besar yang bergerilya sambil ditandu
+HABIBIE|Presiden ketiga, ahli pesawat terbang
+SUPRATMAN|Pencipta lagu Indonesia Raya
+FATMAWATI|Penjahit bendera pusaka Merah Putih
+@Seni, olahraga, hiburan
+CHAIRIL|Penyair Anwar yang menulis puisi "Aku"
+PRAMOEDYA|Penulis Tetralogi Buru
+AFFANDI|Pelukis yang memeras cat langsung dari tubenya
+BENYAMIN|Seniman Betawi yang bermarga S
+DANGDUT|Musik yang rajanya Rhoma Irama
+KERONCONG|Musik Bengawan Solo, juga bunyi perut lapar
+BULUTANGKIS|Olahraga penyumbang emas Olimpiade terbanyak bagi Indonesia
+RAKET|Alat pemukul kok
+MARATON|Lomba lari sekitar 42 kilometer
+JUDO|Bela diri Jepang yang banyak membanting
+SKAKMAT|Akhir permainan catur
+WASIT|Peniup peluit yang sering diprotes
+SOPRAN|Suara tinggi perempuan
+BIOLA|Alat musik yang digesek
+SAKSOFON|Alat musik tiup logam favorit musik jaz
+@Plesetan
+KALENDER|Jumlah harinya ratusan, tetapi muat digantung di dinding
+KENTONGAN|Alarm kampung yang tidak perlu baterai
+ANTRE|Budaya berdiri berurutan, sering diserobot
+LEMBUR|Pulang malam demi bos
+DISKON|Kata yang membuat barang tak perlu jadi terasa perlu
+MANTAN|Dulu disayang, sekarang disenyapkan
+POLISITIDUR|Tidak pernah bangun, tetapi semua kendaraan melambat (dua kata digabung)
+TANGGALTUA|Musim mi instan bagi karyawan (dua kata digabung)

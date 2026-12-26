@@ -1,0 +1,158 @@
+@Hewan
+KUCING|Hewan rumahan yang suka mengeong
+AYAM|Berkokok atau berkotek di kandang
+GAJAH|Hewan darat terbesar, berbelalai
+KUDA|Penarik delman
+SAPI|Penghasil susu dan daging untuk rendang
+KAMBING|Mengembik, sering jadi sate
+BEBEK|Berjalan megal-megol, jago berenang
+IKAN|Bernapas dengan insang
+SEMUT|Kecil, berbaris, doyan gula
+NYAMUK|Mengisap darah, berdenging di telinga
+LEBAH|Penghasil madu
+ULAR|Melata dan tidak berkaki
+KELINCI|Bertelinga panjang, gemar wortel
+MONYET|Pemanjat pohon yang suka pisang
+KATAK|Dulunya kecebong
+CICAK|Pemburu nyamuk di dinding
+BUAYA|Reptil sungai, dijuluki darat kalau gombal
+HARIMAU|Kucing besar berbelang dari Sumatra
+KERBAU|Pembajak sawah
+JERAPAH|Hewan berleher paling panjang
+SINGA|Dijuluki raja hutan
+TIKUS|Musuh bebuyutan kucing
+UDANG|Ada yang bersembunyi di balik batu
+SIPUT|Berjalan lambat sambil membawa rumah
+@Makanan dan minuman
+NASI|Beras yang sudah ditanak
+TEMPE|Kedelai yang diragikan
+TAHU|Temannya tempe, bisa bulat
+SATE|Daging ditusuk lalu dibakar
+BAKSO|Bola daging berkuah
+SOTO|Makanan berkuah khas banyak daerah, dari Lamongan sampai Betawi
+RENDANG|Masakan daging khas Minang
+KERUPUK|Bunyinya kriuk, diperlombakan tiap Agustus
+SAMBAL|Cabai yang diulek
+KOPI|Minuman hitam pengusir kantuk
+TEH|Minuman dari pucuk daun, bisa celup
+SUSU|Minuman putih dari sapi
+MADU|Cairan manis buatan lebah
+GULA|Pemanis dari tebu
+GARAM|Asin, dibuat dari air laut
+KETUPAT|Beras dalam anyaman janur, hadir saat Lebaran
+RUJAK|Potongan buah berbumbu pedas manis
+BUBUR|Nasi yang sangat lembek, ada kubu diaduk dan tidak diaduk
+MARTABAK|Ada yang telur, ada yang manis
+TELUR|Bisa didadar atau diceplok
+ROTI|Dibuat dari tepung dan ragi, lalu dipanggang
+CENDOL|Hijau kenyal dalam es bersantan
+@Buah dan tanaman
+PISANG|Buah kuning, digoreng jadi teman ngopi
+MANGGA|Harum manis adalah salah satu jenisnya
+JERUK|Buah kaya vitamin C, bisa diperas
+DURIAN|Buah berduri yang baunya menyengat
+SEMANGKA|Buah besar, hijau di luar merah di dalam
+PEPAYA|Buah oranye, daunnya pahit
+NANAS|Buah bermata banyak dan bermahkota
+SALAK|Buah berkulit seperti sisik ular
+KELAPA|Pohonnya nyiur, airnya segar
+RAMBUTAN|Buah merah berambut
+PADI|Makin berisi makin merunduk
+MAWAR|Bunga berduri lambang cinta
+MELATI|Bunga putih harum, puspa bangsa
+BAYAM|Sayur kesukaan pelaut kartun yang berotot
+WORTEL|Sayur oranye, baik untuk mata
+JAGUNG|Dibakar saat malam tahun baru
+CABAI|Pedas, harganya sering bikin ibu-ibu menjerit
+BAMBU|Dipakai membuat angklung
+@Rumah dan benda
+PINTU|Diketuk sebelum masuk
+JENDELA|Lubang rumah untuk udara dan cahaya
+KASUR|Alas tidur yang empuk
+BANTAL|Pengganjal kepala saat tidur
+SAPU|Alat membersihkan lantai, ada yang lidi
+PAYUNG|Dibuka saat hujan
+SEPATU|Alas kaki bertali untuk sekolah
+SANDAL|Alas kaki yang sering tertukar di masjid
+KURSI|Tempat duduk yang juga diperebutkan politisi
+MEJA|Berkaki empat tetapi tidak berjalan
+LAMPU|Penerang ruangan
+PIRING|Wadah makan, ada yang terbang
+SENDOK|Pasangan garpu
+GELAS|Wadah minum
+PISAU|Alat pengiris di dapur
+EMBER|Wadah air, juga julukan si tukang bocor rahasia
+SABUN|Berbusa, dipakai mandi
+HANDUK|Pengering badan
+CERMIN|Memantulkan wajahmu
+KUNCI|Pembuka gembok
+JAM|Penunjuk waktu di dinding
+BUKU|Jendela dunia
+PENSIL|Alat tulis yang bisa diraut
+TAS|Dibawa di punggung ke sekolah
+DOMPET|Tempat uang, tipis di akhir bulan
+KIPAS|Mengusir gerah tanpa AC
+GUNTING|Mengalahkan kertas, kalah oleh batu
+KARPET|Alas lantai, yang ajaib bisa terbang
+@Alam
+MATAHARI|Terbit di timur
+BULAN|Satelit alami Bumi
+BINTANG|Berkelip di langit malam
+HUJAN|Air yang turun dari langit
+PELANGI|Muncul seusai hujan, berwarna-warni
+LAUT|Tempat nelayan mencari ikan
+GUNUNG|Yang berapi bisa meletus
+PANTAI|Tepi laut berpasir
+SUNGAI|Air mengalir dari hulu ke hilir
+ANGIN|Tidak terlihat, bisa bikin masuk
+AWAN|Kapas di langit
+API|Panas, bisa membakar
+PASIR|Bahan membuat istana di pantai
+PULAU|Daratan yang dikelilingi air
+BANJIR|Air meluap hingga ke rumah
+@Tubuh dan keluarga
+MATA|Indra penglihat
+HIDUNG|Indra pencium
+TELINGA|Indra pendengar
+GIGI|Disikat dua kali sehari
+TANGAN|Punya lima jari dan suka melambai
+LIDAH|Tidak bertulang tetapi bisa tajam
+PERUT|Berbunyi saat lapar
+LUTUT|Sendi di tengah kaki
+IBU|Surga di telapak kakinya
+AYAH|Kepala keluarga, suami ibu
+KAKEK|Ayahnya ayah
+NENEK|Ibunya ibu
+PAMAN|Adik laki-laki ibu
+ADIK|Saudara yang lebih muda
+BAYI|Manusia yang baru lahir
+@Sehari-hari
+SEKOLAH|Tempat murid belajar
+PASAR|Tempat tawar-menawar
+GURU|Digugu dan ditiru
+DOKTER|Memeriksa orang sakit
+POLISI|Mengatur lalu lintas dan menangkap maling
+PETANI|Bekerja di sawah
+NELAYAN|Mencari ikan di laut
+PILOT|Pengemudi pesawat
+BECAK|Kendaraan roda tiga yang dikayuh
+SEPEDA|Kendaraan roda dua yang dikayuh
+KERETA|Berjalan di atas rel
+PESAWAT|Terbang membawa penumpang
+KAPAL|Kendaraan di laut
+OJEK|Motor sewaan, kini banyak yang daring
+MERAH|Tanda berhenti pada lampu lalu lintas
+PUTIH|Warna bagian bawah bendera Indonesia
+HIJAU|Warna daun
+SENIN|Hari upacara bendera
+JUMAT|Hari sesudah Kamis
+AGUSTUS|Bulan kemerdekaan Indonesia
+MUDIK|Pulang kampung menjelang Lebaran
+TIDUR|Dilakukan saat mengantuk
+MANDI|Rutinitas pagi dan sore dengan air
+BOLA|Benda bundar yang ditendang
+LAYANGAN|Diterbangkan dengan benang
+GITAR|Alat musik petik bersenar enam
+GENDANG|Alat musik yang dipukul
+SEPULUH|Lima ditambah lima
+SEGITIGA|Bangun datar bersisi tiga

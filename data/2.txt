@@ -1,0 +1,158 @@
+@Lawan dan padanan kata
+MANCUNG|Lawan pesek
+BOROS|Lawan hemat
+SENJA|Waktu matahari terbenam, kesukaan penikmat kopi
+FAJAR|Waktu matahari mulai terbit
+CERDAS|Padanan pintar
+DUSTA|Padanan bohong
+KENCAN|Janji bertemu dengan pacar
+CEMAS|Padanan khawatir
+MUJUR|Padanan untung, lawan sial
+LANGKA|Jarang ditemukan
+KIKIR|Pelit, juga alat penghalus besi
+CURAM|Lawan landai
+KERUH|Lawan jernih
+LUNAS|Sudah dibayar semua
+GERSANG|Lawan subur
+TANDUS|Tanah yang tidak bisa ditanami
+SURUT|Lawan pasang
+RAKSASA|Makhluk sangat besar
+MUSUH|Lawan kawan
+HULU|Lawan hilir
+DERMAWAN|Orang yang suka memberi
+ANGKUH|Sombong
+TABAH|Kuat hati menghadapi cobaan
+SEMBUH|Pulih dari sakit
+KUNO|Lawan modern
+@Kota dan daerah
+JAKARTA|Kota tempat Monas berdiri
+BANDUNG|Kota berjuluk Paris van Java
+SURABAYA|Kota Pahlawan
+SEMARANG|Kota Lawang Sewu dan lumpia
+MEDAN|Ibu kota Sumatera Utara
+PADANG|Kota yang rumah makannya ada di mana-mana
+PALEMBANG|Kota pempek
+BALI|Pulau Dewata
+LOMBOK|Pulau di timur Bali, namanya juga berarti cabai
+BOGOR|Kota Hujan
+MALANG|Kota apel di Jawa Timur
+SOLO|Kota Bengawan yang dinyanyikan Gesang
+MANADO|Ibu kota Sulawesi Utara
+MAKASSAR|Kota Pantai Losari dan coto
+AMBON|Kota di Maluku yang dijuluki Manise
+JAYAPURA|Ibu kota Provinsi Papua
+ACEH|Provinsi berjuluk Serambi Mekkah
+MADURA|Pulau penghasil garam dan karapan sapi
+BANTEN|Provinsi tempat tinggal suku Baduy
+PONTIANAK|Kota yang dilintasi garis khatulistiwa
+SAMARINDA|Ibu kota Kalimantan Timur
+KUPANG|Ibu kota Nusa Tenggara Timur
+JAMBI|Provinsi dan ibu kotanya bernama sama, di Sumatra
+SABANG|Ujung barat dalam lagu nasional
+MERAUKE|Ujung timur dalam lagu nasional
+@Budaya Nusantara
+BATIK|Kain bermotif yang dibuat dengan canting
+WAYANG|Pertunjukan bayangan dengan dalang
+DALANG|Pemain di balik wayang, juga otak kejahatan
+GAMELAN|Orkes tradisional Jawa dan Bali
+ANGKLUNG|Alat musik bambu yang digoyang
+KERIS|Senjata berlekuk khas Jawa
+RENCONG|Senjata tradisional Aceh
+MANDAU|Senjata tradisional suku Dayak
+KEBAYA|Busana perempuan yang identik dengan Kartini
+SARUNG|Kain favorit saat ronda
+KECAK|Tari Bali dengan puluhan penari berseru "cak"
+SAMAN|Tari Aceh yang mengandalkan tepukan serempak
+REOG|Kesenian Ponorogo dengan topeng besar
+ONDEL|Kalau diulang, jadi boneka raksasa Betawi
+TIFA|Alat musik pukul dari Papua dan Maluku
+SASANDO|Alat musik petik dari Pulau Rote
+KOLINTANG|Alat musik kayu dari Minahasa
+HONAI|Rumah adat di pegunungan Papua
+JOGLO|Rumah adat Jawa Tengah
+GADANG|Rumah adat Minangkabau, beratap seperti tanduk
+CONGKLAK|Permainan memindahkan biji di papan berlubang
+GASING|Mainan yang berputar pada porosnya
+@Kuliner
+PEMPEK|Olahan ikan dengan kuah cuko
+GUDEG|Nangka muda manis khas Yogyakarta
+RAWON|Sup daging hitam khas Jawa Timur
+KLUWEK|Biji yang membuat rawon menjadi hitam
+KETOPRAK|Tahu, bihun, bumbu kacang; juga seni panggung Jawa
+PECEL|Sayuran berbumbu kacang
+GADO|Kalau diulang, jadi salad Indonesia
+LONTONG|Beras berbungkus daun pisang
+SERABI|Kue bundar dari tepung beras, dipanggang di wajan tanah liat
+KLEPON|Bola hijau berisi gula merah
+ONDE|Kalau diulang, jadi kue bulat berwijen
+TERASI|Bumbu dari udang, baunya tajam
+KUNYIT|Rimpang pewarna kuning
+JAHE|Rimpang penghangat badan
+SANTAN|Perasan kelapa parut
+PAPEDA|Bubur sagu dari Papua dan Maluku
+DAWET|Nama Jawa untuk cendol
+JAMU|Minuman herbal yang digendong mbok
+@Pengetahuan
+JUPITER|Planet terbesar di tata surya
+MARS|Planet merah
+SATURNUS|Planet yang cincinnya paling mencolok
+VENUS|Planet yang dijuluki bintang kejora
+JANTUNG|Organ pemompa darah
+PARU|Kalau diulang, jadi organ pernapasan
+GINJAL|Organ penyaring darah, sepasang
+OKSIGEN|Gas yang kita hirup untuk hidup
+MAGNET|Menarik besi
+KOMPAS|Penunjuk arah utara
+TERMOMETER|Pengukur suhu
+PARASUT|Dikembangkan saat terjun payung
+TELESKOP|Alat pengamat bintang
+KAMERA|Alat pengambil foto
+VAKSIN|Disuntikkan agar kebal penyakit
+MUMI|Jenazah yang diawetkan di Mesir
+PIRAMIDA|Makam firaun
+KOMODO|Kadal terbesar di dunia
+ORANGUTAN|Kera besar berbulu cokelat kemerahan
+BADAK|Hewan bercula di Ujung Kulon
+KANGURU|Hewan Australia berkantong
+PINGUIN|Burung kutub yang tidak bisa terbang
+PAUS|Mamalia terbesar di laut
+KELELAWAR|Mamalia yang bisa terbang
+UNTA|Kapal padang pasir
+RAFFLESIA|Bunga raksasa berbau busuk
+ANGGREK|Bunga bulan, puspa pesona
+TOKYO|Ibu kota Jepang
+PARIS|Kota Menara Eiffel
+KAIRO|Ibu kota Mesir
+RUPIAH|Mata uang Indonesia
+YEN|Mata uang Jepang
+EURO|Mata uang Jerman dan Prancis
+@Sejarah dan negara
+SUKARNO|Presiden pertama Indonesia
+HATTA|Wakil presiden pertama Indonesia
+KARTINI|Pahlawan emansipasi dari Jepara
+DIPONEGORO|Pangeran pemimpin Perang Jawa
+PANCASILA|Dasar negara Indonesia
+GARUDA|Lambang negara Indonesia
+MERDEKA|Dipekikkan sambil mengepalkan tangan
+PROKLAMASI|Dibacakan pada 17 Agustus 1945
+BOROBUDUR|Candi Buddha terbesar di dunia
+PRAMBANAN|Candi Hindu dalam legenda Roro Jonggrang
+@Teka-teki
+BAYANGAN|Selalu mengikutimu, hilang saat gelap
+NAMA|Milikmu, tetapi lebih sering dipakai orang lain
+LUBANG|Makin banyak diambil, makin besar
+UMUR|Naik terus dan tidak pernah turun
+TANGGA|Naik turun, tetapi diam di tempat
+RAHASIA|Kalau diceritakan, tidak ada lagi
+JANJI|Bisa ditepati, bisa diingkari
+GEMA|Menjawab teriakanmu di gunung
+BENSIN|Minuman favorit motor
+SISIR|Bergigi, tetapi tidak menggigit
+JARUM|Bermata satu, tetapi tidak melihat
+SUMUR|Lubang dalam yang ditimba, bukan galian jalan
+PERANGKO|Keliling dunia dengan diam di pojok amplop
+CATUR|Permainan yang kudanya melangkah huruf L
+BATU|Ditemukan di ginjal, di cincin akik, dan di kepala orang ngeyel
+TROTOAR|Hak pejalan kaki yang sering jadi parkiran
+MACET|Penyakit jalan raya pada jam pulang kantor
+CICILAN|Datang tiap bulan tanpa diundang
