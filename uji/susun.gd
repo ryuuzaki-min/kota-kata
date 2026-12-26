@@ -3,12 +3,14 @@ func _init():
 	var gagal := 0
 	for n in [50, 100, 150, 200]:
 		var t0 := Time.get_ticks_msec(); var maks := 0; var isi := 0.0; var kosong := 0; var silang := 0.0
-		var riwayat := {}
+		var riwayat := {}; var lalu := ""; var bentuk := {}
 		for s in 25:
 			var t1 := Time.get_ticks_msec()
-			var h: Dictionary = await Penyusun.new().susun(n, s * 131 + n, riwayat)
+			var h: Dictionary = await Penyusun.new().susun(n, s * 131 + n, riwayat, Callable(), lalu)
 			maks = maxi(maks, Time.get_ticks_msec() - t1)
 			if h.is_empty(): gagal += 1; print("GAGAL ", n, " ", s); continue
+			if h.sidik == lalu: gagal += 1; print("BENTUK TERULANG")
+			lalu = h.sidik; bentuk[lalu] = 1
 			# Periksa mandiri: susun ulang dari daftar kata.
 			var g := {}; var lihat := {}; var huruf := 0
 			for w in h.kata:
@@ -37,6 +39,6 @@ func _init():
 			if h.kata.size() != n: gagal += 1; print("JUMLAH")
 			for r in h.rahasia: if r.j == "": kosong += 1
 			isi += float(g.size()) / (h.w * h.h); silang += float(huruf - g.size()) / n
-		print(n, " rata2 ", (Time.get_ticks_msec() - t0) / 25, "ms maks ", maks, "ms isi ", isi / 25, " silang/kata ", silang / 25, " rahasia kosong ", kosong)
+		print(n, " rata2 ", (Time.get_ticks_msec() - t0) / 25, "ms maks ", maks, "ms isi ", isi / 25, " silang/kata ", silang / 25, " rahasia kosong ", kosong, " bentuk berbeda ", bentuk.size(), "/25")
 	print("LULUS" if gagal == 0 else "GAGAL %d" % gagal)
 	quit()

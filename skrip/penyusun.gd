@@ -1,7 +1,13 @@
 class_name Penyusun extends RefCounted
 ## Menyusun satu papan silang utuh dari beberapa distrik yang saling menyambung.
 const SISI := 15 ## jarak antar pusat distrik, dalam kotak
-const DENAH := {50: Vector2i(2, 2), 100: Vector2i(2, 4), 150: Vector2i(3, 4), 200: Vector2i(4, 4)}
+## Ukuran kerangka yang mungkin; petak yang tidak terisi distrik menjadi danau.
+const DENAH := {
+	50: [Vector2i(2, 2), Vector2i(2, 3), Vector2i(3, 2), Vector2i(3, 3)],
+	100: [Vector2i(3, 3), Vector2i(2, 4), Vector2i(3, 4), Vector2i(4, 3)],
+	150: [Vector2i(3, 4), Vector2i(4, 3), Vector2i(4, 4), Vector2i(3, 5)],
+	200: [Vector2i(4, 4), Vector2i(4, 5), Vector2i(5, 4)]}
+const DANAU := 5.2 ## jari-jari danau, dalam kotak
 
 var kotak := {}     ## Vector2i -> huruf
 var arah := {}      ## Vector2i -> bit arah terpakai (1 mendatar, 2 menurun)
@@ -10,21 +16,24 @@ var kata := []      ## {b, p, d, k}: indeks bank, posisi, arah, distrik
 var pakai := {}     ## indeks bank yang sudah dipakai
 var pusat: Array[Vector2] = []
 var denah: Vector2i
+var peta := []      ## per petak: nomor distrik, atau -1 untuk danau
+var danau: Array[Vector2] = []
 var rng := RandomNumberGenerator.new()
 
 ## Mengembalikan data papan atau {} kalau gagal. `kabar` dipanggil dengan 0..1.
-func susun(jumlah: int, benih: int, riwayat: Dictionary, kabar := Callable()) -> Dictionary:
-	denah = DENAH[jumlah]
-	var n := denah.x * denah.y
+## `hindari` = sidik bentuk papan sebelumnya, supaya bentuknya tidak terulang.
+func susun(jumlah: int, benih: int, riwayat: Dictionary, kabar := Callable(), hindari := "") -> Dictionary:
+	var n: int = {50: 4, 100: 8, 150: 12, 200: 16}[jumlah]
 	for coba in 12:
 		rng.seed = benih + coba * 7919
 		kotak = {}; arah = {}; per_huruf = {}; kata = []; pusat = []; pakai = {}
-		for k in n:
-			# Jalur ular supaya distrik berurutan selalu bertetangga.
-			var y := k / denah.x
-			var x := k % denah.x
-			if y % 2 == 1: x = denah.x - 1 - x
-			pusat.append(Vector2(x + 0.5, y + 0.5) * SISI)
+		var jalur := _jalur(n, DENAH[jumlah][rng.randi() % DENAH[jumlah].size()])
+		while sidik() == hindari: jalur = _jalur(n, DENAH[jumlah][rng.randi() % DENAH[jumlah].size()])
+		for c: Vector2i in jalur:
+			pusat.append((Vector2(c) + Vector2(0.5, 0.5)) * SISI)
+		danau = []
+		for i in peta.size():
+			if peta[i] < 0: danau.append((Vector2(i % denah.x, i / denah.x) + Vector2(0.5, 0.5)) * SISI)
 		var sisa := {}
 		for t in range(1, 5): sisa[t] = Bank.calon(t, riwayat, rng)
 		var gagal := false
@@ -42,11 +51,47 @@ func susun(jumlah: int, benih: int, riwayat: Dictionary, kabar := Callable()) ->
 		if not gagal: return _hasil()
 	return {}
 
+func sidik() -> String: return "%dx%d:%s" % [denah.x, denah.y, ",".join(peta.map(func(x): return str(x)))]
+
+## Jalan acak antarpetak bertetangga sepanjang n distrik: inilah kerangka kotanya.
+func _jalur(n: int, ukuran: Vector2i) -> Array:
+	denah = ukuran
+	var hasil := []
+	while hasil.is_empty():
+		var langkah := [500]
+		hasil = _telusur([Vector2i(rng.randi() % denah.x, rng.randi() % denah.y)], n, langkah)
+	# Buang baris atau kolom yang kosong seluruhnya.
+	var a := Vector2i(99, 99)
+	var z := Vector2i(-1, -1)
+	for c: Vector2i in hasil: a = a.min(c); z = z.max(c)
+	denah = z - a + Vector2i.ONE
+	hasil = hasil.map(func(c): return c - a)
+	peta = []; peta.resize(denah.x * denah.y); peta.fill(-1)
+	for k in n: peta[hasil[k].y * denah.x + hasil[k].x] = k
+	return hasil
+
+func _telusur(jalan: Array, n: int, langkah: Array) -> Array:
+	if jalan.size() == n: return jalan
+	langkah[0] -= 1
+	if langkah[0] < 0: return []
+	var arah4 := [Vector2i(1, 0), Vector2i(-1, 0), Vector2i(0, 1), Vector2i(0, -1)]
+	for i in 3:
+		var r := rng.randi_range(i, 3)
+		var s = arah4[i]; arah4[i] = arah4[r]; arah4[r] = s
+	for m in arah4:
+		var c: Vector2i = jalan[-1] + m
+		if c.x < 0 or c.y < 0 or c.x >= denah.x or c.y >= denah.y or jalan.has(c): continue
+		var h := _telusur(jalan + [c], n, langkah)
+		if not h.is_empty(): return h
+	return []
+
 func _tambah(calon: Array, k: int, ke: int) -> bool:
 	if kata.is_empty():
 		var b: int = calon.pop_front()
 		var j: String = Bank.semua()[b][0]
-		_taruh(b, Vector2i(int(pusat[0].x) - j.length() / 2, int(pusat[0].y)), 0, k)
+		var d := rng.randi() % 2
+		var p := Vector2i(pusat[0]) + Vector2i(rng.randi_range(-2, 2), rng.randi_range(-2, 2))
+		_taruh(b, p - (Vector2i(j.length() / 2, 0) if d == 0 else Vector2i(0, j.length() / 2)), d, k)
 		return true
 	var baik := -1e9
 	var pilih := []
@@ -96,6 +141,7 @@ func _cek(j: String, p: Vector2i, d: int) -> int:
 		if kotak.has(c):
 			if kotak[c] != j[i] or arah[c] & (1 << d): return -1
 			silang += 1
+		elif danau.any(func(q): return q.distance_to(Vector2(c) + Vector2(0.5, 0.5)) < DANAU + 0.9): return -1
 		elif kotak.has(c + samping) or kotak.has(c - samping): return -1
 	return silang if silang < j.length() else -1
 
@@ -156,5 +202,5 @@ func _hasil() -> Dictionary:
 				dapat = {"j": r, "c": c}
 				break
 		rahasia.append(dapat)
-	return {"w": denah.x * SISI, "h": denah.y * SISI, "dx": denah.x, "dy": denah.y,
+	return {"w": denah.x * SISI, "h": denah.y * SISI, "dx": denah.x, "dy": denah.y, "peta": peta, "sidik": sidik(),
 		"kata": daftar, "rahasia": rahasia, "pusat": pusat.map(func(v): return [v.x, v.y])}

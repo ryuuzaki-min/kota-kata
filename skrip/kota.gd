@@ -65,7 +65,7 @@ func _partikel(n: int, umur: float, w: Color, u: float) -> CPUParticles3D:
 	add_child(p)
 	return p
 
-func tingkat(k: int) -> int: return k * 4 / int(g.papan.dx * g.papan.dy)
+func tingkat(k: int) -> int: return k * 4 / int(g.papan.pusat.size())
 
 func bangun(permainan: Permainan) -> void:
 	g = permainan
@@ -79,6 +79,10 @@ func bangun(permainan: Permainan) -> void:
 	_taruh(pulau, Vector3(W / 2.0, -0.6, H / 2.0))
 	tanah_mat.set_shader_parameter("denah", Vector2(g.papan.dx, g.papan.dy))
 	tanah_mat.set_shader_parameter("sisi", float(S))
+	var pt := PackedFloat32Array(); pt.resize(25); pt.fill(-1.0)
+	var peta := _peta()
+	for i in peta.size(): pt[i] = float(tingkat(peta[i])) if peta[i] >= 0 else -1.0
+	tanah_mat.set_shader_parameter("peta", pt)
 	var laut := PlaneMesh.new(); laut.size = Vector2(700, 700); laut.material = laut_mat
 	_taruh(laut, Vector3(W / 2.0, -0.7, H / 2.0))
 	laut_mat.set_shader_parameter("ukuran", Vector2(W, H))
@@ -106,6 +110,18 @@ func bangun(permainan: Permainan) -> void:
 		if g.penuh(w): berdiri[w] = true; _hias_kata(w, true)
 	segarkan()
 	hari_ke = g.kemajuan(); hari = hari_ke
+
+## Letak distrik per petak. Simpanan lama belum punya peta: selalu jalur ular.
+func _peta() -> Array:
+	if g.papan.has("peta"): return g.papan.peta
+	var a := []
+	for y in g.papan.dy: for x in g.papan.dx: a.append(y * g.papan.dx + (x if y % 2 == 0 else g.papan.dx - 1 - x))
+	return a
+
+func _di_danau(c: Vector2i) -> bool:
+	var i := c.y / S * int(g.papan.dx) + c.x / S
+	if c.x < 0 or c.y < 0 or c.x >= g.papan.w or c.y >= g.papan.h or _peta()[i] >= 0: return false
+	return (Vector2(c.x % S, c.y % S) + Vector2(0.5, 0.5)).distance_to(Vector2(S, S) / 2.0) < Penyusun.DANAU + 0.8
 
 func _taruh(m: Mesh, p: Vector3) -> MeshInstance3D:
 	var x := MeshInstance3D.new(); x.mesh = m; x.position = p; _anak.add_child(x)
@@ -202,13 +218,19 @@ func _sebar(rng: RandomNumberGenerator, W: int, H: int):
 	var isi := ["rumah", "lapak", "kantor", "menara"]
 	for y in H: for x in W:
 		var c := Vector2i(x, y)
-		if g.sel.has(c) or rng.randf() > 0.52: continue
+		if g.sel.has(c) or rng.randf() > 0.52 or _di_danau(c): continue
 		var dekat := -1
 		for r in [1, 2, 3]:
 			for d in [Vector2i(r, 0), Vector2i(-r, 0), Vector2i(0, r), Vector2i(0, -r), Vector2i(r, r), Vector2i(-r, -r)]:
 				if g.sel.has(c + d): dekat = g.sel[c + d][0]; break
 			if dekat >= 0: break
-		if dekat < 0: dekat = rng.randi_range(0, g.papan.kata.size() - 1)
+		if dekat < 0:
+			# Petak terpencil: ikut kata dari distrik terdekat.
+			var jr := 1e9
+			for i in g.papan.kata.size():
+				var q: Dictionary = g.papan.kata[i]
+				var e := Vector2(q.x - x, q.y - y).length_squared()
+				if e < jr: jr = e; dekat = i
 		var t := tingkat(g.papan.kata[dekat].k)
 		var j: String = isi[t] if rng.randf() < 0.42 else ("palem" if rng.randf() < 0.3 else "pohon")
 		if not daftar.has(j): daftar[j] = []
@@ -238,6 +260,7 @@ func _sebar(rng: RandomNumberGenerator, W: int, H: int):
 			var lapang := 0.0
 			for ey in range(-1, 2): for ex in range(-1, 2):
 				if g.sel.has(c + Vector2i(ex, ey)): lapang -= 10.0 if ex == 0 and ey == 0 else 2.0
+			if _di_danau(c): lapang -= 50.0
 			lapang -= Vector2(dx, dy).length() * 0.1
 			if lapang > baik: baik = lapang; pilih = c
 		tg.multimesh.set_instance_transform(k, Transform3D(Basis(), Vector3(pilih.x + 0.5, 0, pilih.y + 0.5)))

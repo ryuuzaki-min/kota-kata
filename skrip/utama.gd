@@ -262,10 +262,10 @@ func _baru(n: int):
 	while d.is_empty():
 		d = await Penyusun.new().susun(n, randi() % 1000000, r, func(x):
 			p.value = x
-			await get_tree().process_frame)
+			await get_tree().process_frame, _atur("sidik", ""))
 	var ke: int = int(_atur("main", 0)) + 1
 	for w in d.kata: r[w.j] = ke
-	cfg.set_value("s", "main", ke); _setel("riwayat", r)
+	cfg.set_value("s", "main", ke); cfg.set_value("s", "sidik", d.sidik); _setel("riwayat", r)
 	g = Permainan.new(); g.mulai(d); _contoh = false
 	kota.bangun(g)
 	g.simpan()
